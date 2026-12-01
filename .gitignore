@@ -1,0 +1,19 @@
+# generated at run time
+logs/
+.graftcode/
+Binaries.zip
+node_modules/
+callers/node/g-*/
+callers/netcore/nuget.config
+callers/netcore/packages/
+bin/
+obj/
+target/
+out/
+venv/
+.venv/
+__pycache__/
+*.pyc
+php-zts-src/
+.cursor/
+.DS_Store

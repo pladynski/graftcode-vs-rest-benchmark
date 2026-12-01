@@ -1,0 +1,24 @@
+[2026-12-01 09:39:50 CET] build servers
+[2026-12-01 09:39:57 CET] gg java pid=529153 ws://localhost:47101/ws  npm: npm install --registry https://grft.dev/<per-run-project-key> @graft/maven-groupid_bench_artifactid_benchjava@1.0.0
+[2026-12-01 09:39:59 CET] gg netcore pid=529156 ws://localhost:47102/ws  npm: npm install --registry https://grft.dev/<per-run-project-key> @graft/nuget-benchnet@1.0.0
+[2026-12-01 09:40:06 CET] gg python pid=529160 ws://localhost:47103/ws  npm: npm install --registry https://grft.dev/<per-run-project-key> @graft/pypi-benchpy@1.0.0
+[2026-12-01 09:40:06 CET] gg node pid=529162 ws://localhost:47104/ws  npm: npm install --registry https://grft.dev/<per-run-project-key> @graft/npm-benchnode@1.0.0
+[2026-12-01 09:40:06 CET] gg php pid=529166 ws://localhost:47105/ws  npm: npm install --registry https://grft.dev/<per-run-project-key> @graft/packagist-vendor_bench_packagename_benchphp@1.0.0
+[2026-12-01 09:40:06 CET] gg ruby pid=529168 ws://localhost:47106/ws  npm: npm install --registry https://grft.dev/<per-run-project-key> @graft/rubygems-calc@0.0.0
+[2026-12-01 09:40:06 CET] install grafts
+[2026-12-01 09:40:42 CET] python graft for php: generated code invalid (duplicate unnamed_var), patched locally
+port 47301: {"result":3} pid=530292
+port 47302: {"result":3} pid=530294
+port 47303: {"result":3} pid=530295
+port 47304: {"result":3} pid=530296
+port 47305: {"result":3} pid=530360 530363
+port 47306: {"result":3} pid=530361
+[2026-12-01 09:41:00 CET] rep 1
+[2026-12-01 09:41:18 CET] rep 2
+[2026-12-01 09:41:35 CET] rep 3
+[2026-12-01 09:41:52 CET] rep 4
+[2026-12-01 09:42:09 CET] rep 5
+[2026-12-01 09:42:26 CET] strace node->java graft (1050 calls): connect() to :47101 = 1; result {"caller":"node","server":"java","mode":"graft","pid":537915,"n":1000,"firstMs":23.477,"totalMs":126.786,"avgUs":126.8,"conns":1}
+[2026-12-01 09:42:27 CET] strace netcore->java graft (1050 calls): connect() to :47101 = 1; result {"caller":"netcore","server":"java","mode":"graft","pid":537944,"n":1000,"firstMs":199.999,"totalMs":245.932,"avgUs":245.9,"conns":1}
+[2026-12-01 09:42:28 CET] strace python->java graft (1050 calls): connect() to :47101 = 3; result {"caller": "python", "server": "java", "mode": "graft", "pid": 537983, "n": 1000, "firstMs": 27.917, "totalMs": 266.762, "avgUs": 266.8, "conns": 1}
+[2026-12-01 09:42:31 CET] done: ./logs/run-20261201-093950

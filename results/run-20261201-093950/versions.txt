@@ -1,0 +1,14 @@
+date: 2026-12-01 09:41:00 CET
+cpu: Intel(R) Xeon(R) Processor, 8 vCPU
+kernel: 6.12.113+
+loadavg before: 0.63 0.81 1.26 2/1675 530444
+gg: 1.5.1
+node: v24.22.1  hypertube-nodejs-sdk: 3.2.2
+dotnet runtime: Microsoft.AspNetCore.App 8.0.30 [/home/box/.dotnet/shared/Microsoft.AspNetCore.App] Microsoft.AspNetCore.App 8.0.34 [/home/box/.dotnet/shared/Microsoft.AspNetCore.App] Microsoft.NETCore.App 8.0.30 [/home/box/.dotnet/shared/Microsoft.NETCore.App] Microsoft.NETCore.App 8.0.34 [/home/box/.dotnet/shared/Microsoft.NETCore.App]  Hypertube .NET SDK: hypertube.netcore.core 3.2.1 hypertube.netcore.sdk 3.2.1 hypertube.netcore.utils 3.2.1
+python: Python 3.13.5  hypertube-python-sdk: 3.2.1  requests: 2.34.2
+java: openjdk version "21.0.13.1" 2026-11-17
+php (gg, ZTS embed): PHP 8.5.13 (cli) (built: Dec  1 2026 09:27:49) (ZTS)   php-fpm (REST): PHP 8.4.28 (fpm-fcgi) (built: Nov 18 2026 10:55:31) (NTS)   nginx: nginx version: nginx/1.26.3
+ruby: ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux-gnu]   puma: 8.1.4   rack: 3.2.9
+REST python: fastapi 0.165.0 httptools 0.9.0 pydantic 2.14.4 uvicorn 0.55.0 uvloop 0.23.0
+REST netcore: ASP.NET Core minimal API (Kestrel) net8.0; REST java: JDK com.sun.net.httpserver (-Dsun.net.httpserver.nodelay=true); REST node: node:http
+loadavg after: 1.02 0.93 1.26 1/1678 538002

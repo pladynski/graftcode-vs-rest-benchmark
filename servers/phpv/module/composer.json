@@ -1,0 +1,7 @@
+{
+  "name": "bench/benchphpv",
+  "version": "1.0.1",
+  "type": "library",
+  "autoload": { "psr-4": { "BenchV\\": "src/" } },
+  "require": { "php": ">=8.1" }
+}

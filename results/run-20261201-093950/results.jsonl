@@ -1,0 +1,240 @@
+{"caller":"node","server":"java","mode":"graft","pid":530534,"n":1000,"firstMs":20.8,"totalMs":157.669,"avgUs":157.7,"conns":1,"rep":1,"serverPid":"529153"}
+{"caller":"node","server":"java","mode":"rest","pid":530570,"n":1000,"firstMs":37.161,"totalMs":430.982,"avgUs":431,"conns":2,"rep":1,"serverPid":"530292"}
+{"caller":"node","server":"java","mode":"resthttp","pid":530604,"n":1000,"firstMs":5.586,"totalMs":118.994,"avgUs":119,"conns":1,"rep":1,"serverPid":"530292"}
+{"caller":"netcore","server":"java","mode":"graft","pid":530639,"n":1000,"firstMs":168.071,"totalMs":124.444,"avgUs":124.4,"conns":1,"rep":1,"serverPid":"529153"}
+{"caller":"netcore","server":"java","mode":"rest","pid":530682,"n":1000,"firstMs":70.114,"totalMs":84.992,"avgUs":85,"conns":1,"rep":1,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "graft", "pid": 530725, "n": 1000, "firstMs": 16.598, "totalMs": 159.519, "avgUs": 159.5, "conns": 1,"rep":1,"serverPid":"529153"}
+{"caller": "python", "server": "java", "mode": "rest", "pid": 530751, "n": 1000, "firstMs": 2.148, "totalMs": 396.966, "avgUs": 397.0, "conns": 1,"rep":1,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "resthttp", "pid": 530770, "n": 1000, "firstMs": 1.92, "totalMs": 103.581, "avgUs": 103.6, "conns": 1,"rep":1,"serverPid":"530292"}
+{"caller":"node","server":"netcore","mode":"graft","pid":530790,"n":1000,"firstMs":21.35,"totalMs":168.143,"avgUs":168.1,"conns":1,"rep":1,"serverPid":"529156"}
+{"caller":"node","server":"netcore","mode":"rest","pid":530828,"n":1000,"firstMs":39.661,"totalMs":365.725,"avgUs":365.7,"conns":2,"rep":1,"serverPid":"530294"}
+{"caller":"node","server":"netcore","mode":"resthttp","pid":530855,"n":1000,"firstMs":5.437,"totalMs":124.559,"avgUs":124.6,"conns":1,"rep":1,"serverPid":"530294"}
+{"caller":"netcore","server":"netcore","mode":"graft","pid":530887,"n":1000,"firstMs":159.77,"totalMs":105.82,"avgUs":105.8,"conns":1,"rep":1,"serverPid":"529156"}
+{"caller":"netcore","server":"netcore","mode":"rest","pid":530919,"n":1000,"firstMs":76.522,"totalMs":107.418,"avgUs":107.4,"conns":1,"rep":1,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "graft", "pid": 530953, "n": 1000, "firstMs": 19.36, "totalMs": 139.252, "avgUs": 139.3, "conns": 1,"rep":1,"serverPid":"529156"}
+{"caller": "python", "server": "netcore", "mode": "rest", "pid": 531023, "n": 1000, "firstMs": 2.0, "totalMs": 609.747, "avgUs": 609.7, "conns": 1,"rep":1,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "resthttp", "pid": 531146, "n": 1000, "firstMs": 1.962, "totalMs": 95.017, "avgUs": 95.0, "conns": 1,"rep":1,"serverPid":"530294"}
+{"caller":"node","server":"python","mode":"graft","pid":531166,"n":1000,"firstMs":18.156,"totalMs":283.719,"avgUs":283.7,"conns":1,"rep":1,"serverPid":"529160"}
+{"caller":"node","server":"python","mode":"rest","pid":531200,"n":1000,"firstMs":39.17,"totalMs":504.205,"avgUs":504.2,"conns":2,"rep":1,"serverPid":"530295"}
+{"caller":"node","server":"python","mode":"resthttp","pid":531236,"n":1000,"firstMs":6.378,"totalMs":224.119,"avgUs":224.1,"conns":1,"rep":1,"serverPid":"530295"}
+{"caller":"netcore","server":"python","mode":"graft","pid":531271,"n":1000,"firstMs":151.032,"totalMs":209.559,"avgUs":209.6,"conns":1,"rep":1,"serverPid":"529160"}
+{"caller":"netcore","server":"python","mode":"rest","pid":531304,"n":1000,"firstMs":72.313,"totalMs":228.622,"avgUs":228.6,"conns":1,"rep":1,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "graft", "pid": 531342, "n": 1000, "firstMs": 16.389, "totalMs": 285.011, "avgUs": 285.0, "conns": 1,"rep":1,"serverPid":"529160"}
+{"caller": "python", "server": "python", "mode": "rest", "pid": 531365, "n": 1000, "firstMs": 2.483, "totalMs": 597.404, "avgUs": 597.4, "conns": 1,"rep":1,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "resthttp", "pid": 531390, "n": 1000, "firstMs": 1.91, "totalMs": 220.808, "avgUs": 220.8, "conns": 1,"rep":1,"serverPid":"530295"}
+{"caller":"node","server":"node","mode":"graft","pid":531410,"n":1000,"firstMs":19.633,"totalMs":305.144,"avgUs":305.1,"conns":1,"rep":1,"serverPid":"529162"}
+{"caller":"node","server":"node","mode":"rest","pid":531444,"n":1000,"firstMs":32.557,"totalMs":286.192,"avgUs":286.2,"conns":2,"rep":1,"serverPid":"530296"}
+{"caller":"node","server":"node","mode":"resthttp","pid":531472,"n":1000,"firstMs":5.765,"totalMs":90.777,"avgUs":90.8,"conns":1,"rep":1,"serverPid":"530296"}
+{"caller":"netcore","server":"node","mode":"graft","pid":531501,"n":1000,"firstMs":148.225,"totalMs":145.686,"avgUs":145.7,"conns":1,"rep":1,"serverPid":"529162"}
+{"caller":"netcore","server":"node","mode":"rest","pid":531540,"n":1000,"firstMs":70.629,"totalMs":53.252,"avgUs":53.3,"conns":1,"rep":1,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "graft", "pid": 531574, "n": 1000, "firstMs": 16.928, "totalMs": 197.474, "avgUs": 197.5, "conns": 1,"rep":1,"serverPid":"529162"}
+{"caller": "python", "server": "node", "mode": "rest", "pid": 531605, "n": 1000, "firstMs": 1.745, "totalMs": 393.877, "avgUs": 393.9, "conns": 1,"rep":1,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "resthttp", "pid": 531627, "n": 1000, "firstMs": 1.649, "totalMs": 81.954, "avgUs": 82.0, "conns": 1,"rep":1,"serverPid":"530296"}
+{"caller":"node","server":"php","mode":"graft","pid":531647,"n":1000,"firstMs":18.082,"totalMs":105.59,"avgUs":105.6,"conns":1,"rep":1,"serverPid":"529166"}
+{"caller":"node","server":"php","mode":"rest","pid":531678,"n":1000,"firstMs":36.139,"totalMs":294.793,"avgUs":294.8,"conns":2,"rep":1,"serverPid":"530360 530363"}
+{"caller":"node","server":"php","mode":"resthttp","pid":531711,"n":1000,"firstMs":6.429,"totalMs":104.1,"avgUs":104.1,"conns":1,"rep":1,"serverPid":"530360 530363"}
+{"caller":"netcore","server":"php","mode":"graft","rep":1,"error":"Unhandled exception. System.ArgumentException: no graft for php   at Program.<Main>$(String[] args) in ./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)"}
+{"caller":"netcore","server":"php","mode":"rest","pid":531760,"n":1000,"firstMs":68.075,"totalMs":91.832,"avgUs":91.8,"conns":1,"rep":1,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "graft", "pid": 531794, "n": 1000, "firstMs": 17.083, "totalMs": 136.127, "avgUs": 136.1, "conns": 1,"rep":1,"serverPid":"529166"}
+{"caller": "python", "server": "php", "mode": "rest", "pid": 531820, "n": 1000, "firstMs": 1.925, "totalMs": 445.105, "avgUs": 445.1, "conns": 1,"rep":1,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "resthttp", "pid": 531839, "n": 1000, "firstMs": 1.777, "totalMs": 99.13, "avgUs": 99.1, "conns": 1,"rep":1,"serverPid":"530360 530363"}
+{"caller":"node","server":"ruby","mode":"graft","pid":531859,"n":1000,"firstMs":17.757,"totalMs":125.286,"avgUs":125.3,"conns":1,"rep":1,"serverPid":"529168"}
+{"caller":"node","server":"ruby","mode":"rest","pid":531896,"n":1000,"firstMs":33.515,"totalMs":347.179,"avgUs":347.2,"conns":2,"rep":1,"serverPid":"530361"}
+{"caller":"node","server":"ruby","mode":"resthttp","pid":531925,"n":1000,"firstMs":6.323,"totalMs":131.788,"avgUs":131.8,"conns":1,"rep":1,"serverPid":"530361"}
+{"caller":"netcore","server":"ruby","mode":"graft","pid":531956,"n":1000,"firstMs":141.325,"totalMs":110.924,"avgUs":110.9,"conns":1,"rep":1,"serverPid":"529168"}
+{"caller":"netcore","server":"ruby","mode":"rest","pid":531992,"n":1000,"firstMs":78.784,"totalMs":190.99,"avgUs":191,"conns":1,"rep":1,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "graft", "pid": 532038, "n": 1000, "firstMs": 16.301, "totalMs": 175.752, "avgUs": 175.8, "conns": 1,"rep":1,"serverPid":"529168"}
+{"caller": "python", "server": "ruby", "mode": "rest", "pid": 532061, "n": 1000, "firstMs": 2.494, "totalMs": 565.528, "avgUs": 565.5, "conns": 1,"rep":1,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "resthttp", "pid": 532089, "n": 1000, "firstMs": 2.308, "totalMs": 111.672, "avgUs": 111.7, "conns": 1,"rep":1,"serverPid":"530361"}
+{"caller":"node","server":"java","mode":"graft","pid":532114,"n":1000,"firstMs":17.186,"totalMs":117.609,"avgUs":117.6,"conns":1,"rep":2,"serverPid":"529153"}
+{"caller":"node","server":"java","mode":"rest","pid":532148,"n":1000,"firstMs":35.89,"totalMs":295.191,"avgUs":295.2,"conns":2,"rep":2,"serverPid":"530292"}
+{"caller":"node","server":"java","mode":"resthttp","pid":532175,"n":1000,"firstMs":5.678,"totalMs":91.68,"avgUs":91.7,"conns":1,"rep":2,"serverPid":"530292"}
+{"caller":"netcore","server":"java","mode":"graft","pid":532204,"n":1000,"firstMs":155.661,"totalMs":96.071,"avgUs":96.1,"conns":1,"rep":2,"serverPid":"529153"}
+{"caller":"netcore","server":"java","mode":"rest","pid":532242,"n":1000,"firstMs":73.192,"totalMs":69.343,"avgUs":69.3,"conns":1,"rep":2,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "graft", "pid": 532276, "n": 1000, "firstMs": 15.166, "totalMs": 136.493, "avgUs": 136.5, "conns": 1,"rep":2,"serverPid":"529153"}
+{"caller": "python", "server": "java", "mode": "rest", "pid": 532299, "n": 1000, "firstMs": 1.616, "totalMs": 391.393, "avgUs": 391.4, "conns": 1,"rep":2,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "resthttp", "pid": 532322, "n": 1000, "firstMs": 1.917, "totalMs": 83.905, "avgUs": 83.9, "conns": 1,"rep":2,"serverPid":"530292"}
+{"caller":"node","server":"netcore","mode":"graft","pid":532342,"n":1000,"firstMs":17.669,"totalMs":98.952,"avgUs":99,"conns":1,"rep":2,"serverPid":"529156"}
+{"caller":"node","server":"netcore","mode":"rest","pid":532374,"n":1000,"firstMs":36.251,"totalMs":375.723,"avgUs":375.7,"conns":2,"rep":2,"serverPid":"530294"}
+{"caller":"node","server":"netcore","mode":"resthttp","pid":532408,"n":1000,"firstMs":5.498,"totalMs":95.869,"avgUs":95.9,"conns":1,"rep":2,"serverPid":"530294"}
+{"caller":"netcore","server":"netcore","mode":"graft","pid":532437,"n":1000,"firstMs":148.057,"totalMs":93.782,"avgUs":93.8,"conns":1,"rep":2,"serverPid":"529156"}
+{"caller":"netcore","server":"netcore","mode":"rest","pid":532477,"n":1000,"firstMs":76.859,"totalMs":77.167,"avgUs":77.2,"conns":1,"rep":2,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "graft", "pid": 532514, "n": 1000, "firstMs": 16.639, "totalMs": 157.234, "avgUs": 157.2, "conns": 1,"rep":2,"serverPid":"529156"}
+{"caller": "python", "server": "netcore", "mode": "rest", "pid": 532537, "n": 1000, "firstMs": 1.965, "totalMs": 426.269, "avgUs": 426.3, "conns": 1,"rep":2,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "resthttp", "pid": 532556, "n": 1000, "firstMs": 1.45, "totalMs": 91.836, "avgUs": 91.8, "conns": 1,"rep":2,"serverPid":"530294"}
+{"caller":"node","server":"python","mode":"graft","pid":532576,"n":1000,"firstMs":18.11,"totalMs":268.934,"avgUs":268.9,"conns":1,"rep":2,"serverPid":"529160"}
+{"caller":"node","server":"python","mode":"rest","pid":532613,"n":1000,"firstMs":36.84,"totalMs":530.67,"avgUs":530.7,"conns":2,"rep":2,"serverPid":"530295"}
+{"caller":"node","server":"python","mode":"resthttp","pid":532643,"n":1000,"firstMs":6.216,"totalMs":236.841,"avgUs":236.8,"conns":1,"rep":2,"serverPid":"530295"}
+{"caller":"netcore","server":"python","mode":"graft","pid":532672,"n":1000,"firstMs":148.868,"totalMs":221.391,"avgUs":221.4,"conns":1,"rep":2,"serverPid":"529160"}
+{"caller":"netcore","server":"python","mode":"rest","pid":532705,"n":1000,"firstMs":85.387,"totalMs":228.94,"avgUs":228.9,"conns":1,"rep":2,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "graft", "pid": 532746, "n": 1000, "firstMs": 15.795, "totalMs": 245.55, "avgUs": 245.5, "conns": 1,"rep":2,"serverPid":"529160"}
+{"caller": "python", "server": "python", "mode": "rest", "pid": 532770, "n": 1000, "firstMs": 2.522, "totalMs": 590.848, "avgUs": 590.8, "conns": 1,"rep":2,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "resthttp", "pid": 532793, "n": 1000, "firstMs": 1.743, "totalMs": 224.627, "avgUs": 224.6, "conns": 1,"rep":2,"serverPid":"530295"}
+{"caller":"node","server":"node","mode":"graft","pid":532822,"n":1000,"firstMs":18.075,"totalMs":173.163,"avgUs":173.2,"conns":1,"rep":2,"serverPid":"529162"}
+{"caller":"node","server":"node","mode":"rest","pid":532859,"n":1000,"firstMs":32.713,"totalMs":279.913,"avgUs":279.9,"conns":2,"rep":2,"serverPid":"530296"}
+{"caller":"node","server":"node","mode":"resthttp","pid":532886,"n":1000,"firstMs":5.521,"totalMs":79.607,"avgUs":79.6,"conns":1,"rep":2,"serverPid":"530296"}
+{"caller":"netcore","server":"node","mode":"graft","pid":532915,"n":1000,"firstMs":158.072,"totalMs":130.867,"avgUs":130.9,"conns":1,"rep":2,"serverPid":"529162"}
+{"caller":"netcore","server":"node","mode":"rest","pid":532950,"n":1000,"firstMs":80.484,"totalMs":48.966,"avgUs":49,"conns":1,"rep":2,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "graft", "pid": 532984, "n": 1000, "firstMs": 16.438, "totalMs": 182.941, "avgUs": 182.9, "conns": 1,"rep":2,"serverPid":"529162"}
+{"caller": "python", "server": "node", "mode": "rest", "pid": 533007, "n": 1000, "firstMs": 1.813, "totalMs": 443.409, "avgUs": 443.4, "conns": 1,"rep":2,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "resthttp", "pid": 533032, "n": 1000, "firstMs": 1.378, "totalMs": 80.078, "avgUs": 80.1, "conns": 1,"rep":2,"serverPid":"530296"}
+{"caller":"node","server":"php","mode":"graft","pid":533052,"n":1000,"firstMs":17.553,"totalMs":113.014,"avgUs":113,"conns":1,"rep":2,"serverPid":"529166"}
+{"caller":"node","server":"php","mode":"rest","pid":533083,"n":1000,"firstMs":32.601,"totalMs":447.543,"avgUs":447.5,"conns":2,"rep":2,"serverPid":"530360 530363"}
+{"caller":"node","server":"php","mode":"resthttp","pid":533113,"n":1000,"firstMs":5.909,"totalMs":123.342,"avgUs":123.3,"conns":1,"rep":2,"serverPid":"530360 530363"}
+{"caller":"netcore","server":"php","mode":"graft","rep":2,"error":"./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)Unhandled exception. System.ArgumentException: no graft for php   at Program.<Main>$(String[] args) in ./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)"}
+{"caller":"netcore","server":"php","mode":"rest","pid":533162,"n":1000,"firstMs":73.474,"totalMs":113.838,"avgUs":113.8,"conns":1,"rep":2,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "graft", "pid": 533196, "n": 1000, "firstMs": 16.237, "totalMs": 152.306, "avgUs": 152.3, "conns": 1,"rep":2,"serverPid":"529166"}
+{"caller": "python", "server": "php", "mode": "rest", "pid": 533234, "n": 1000, "firstMs": 1.627, "totalMs": 458.979, "avgUs": 459.0, "conns": 1,"rep":2,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "resthttp", "pid": 533264, "n": 1000, "firstMs": 1.814, "totalMs": 102.09, "avgUs": 102.1, "conns": 1,"rep":2,"serverPid":"530360 530363"}
+{"caller":"node","server":"ruby","mode":"graft","pid":533287,"n":1000,"firstMs":17.74,"totalMs":113.813,"avgUs":113.8,"conns":1,"rep":2,"serverPid":"529168"}
+{"caller":"node","server":"ruby","mode":"rest","pid":533318,"n":1000,"firstMs":34.97,"totalMs":330.594,"avgUs":330.6,"conns":2,"rep":2,"serverPid":"530361"}
+{"caller":"node","server":"ruby","mode":"resthttp","pid":533347,"n":1000,"firstMs":6.042,"totalMs":124.988,"avgUs":125,"conns":1,"rep":2,"serverPid":"530361"}
+{"caller":"netcore","server":"ruby","mode":"graft","pid":533378,"n":1000,"firstMs":148.564,"totalMs":115.821,"avgUs":115.8,"conns":1,"rep":2,"serverPid":"529168"}
+{"caller":"netcore","server":"ruby","mode":"rest","pid":533417,"n":1000,"firstMs":72.449,"totalMs":171.806,"avgUs":171.8,"conns":1,"rep":2,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "graft", "pid": 533454, "n": 1000, "firstMs": 16.365, "totalMs": 147.798, "avgUs": 147.8, "conns": 1,"rep":2,"serverPid":"529168"}
+{"caller": "python", "server": "ruby", "mode": "rest", "pid": 533480, "n": 1000, "firstMs": 1.801, "totalMs": 559.527, "avgUs": 559.5, "conns": 1,"rep":2,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "resthttp", "pid": 533501, "n": 1000, "firstMs": 1.932, "totalMs": 135.839, "avgUs": 135.8, "conns": 1,"rep":2,"serverPid":"530361"}
+{"caller":"node","server":"java","mode":"graft","pid":533526,"n":1000,"firstMs":16.95,"totalMs":127.21,"avgUs":127.2,"conns":1,"rep":3,"serverPid":"529153"}
+{"caller":"node","server":"java","mode":"rest","pid":533563,"n":1000,"firstMs":34.882,"totalMs":267.665,"avgUs":267.7,"conns":2,"rep":3,"serverPid":"530292"}
+{"caller":"node","server":"java","mode":"resthttp","pid":533590,"n":1000,"firstMs":5.52,"totalMs":82.644,"avgUs":82.6,"conns":1,"rep":3,"serverPid":"530292"}
+{"caller":"netcore","server":"java","mode":"graft","pid":533619,"n":1000,"firstMs":144.299,"totalMs":85.276,"avgUs":85.3,"conns":1,"rep":3,"serverPid":"529153"}
+{"caller":"netcore","server":"java","mode":"rest","pid":533654,"n":1000,"firstMs":72.266,"totalMs":57.562,"avgUs":57.6,"conns":1,"rep":3,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "graft", "pid": 533688, "n": 1000, "firstMs": 15.784, "totalMs": 155.532, "avgUs": 155.5, "conns": 1,"rep":3,"serverPid":"529153"}
+{"caller": "python", "server": "java", "mode": "rest", "pid": 533721, "n": 1000, "firstMs": 1.784, "totalMs": 386.936, "avgUs": 386.9, "conns": 1,"rep":3,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "resthttp", "pid": 533746, "n": 1000, "firstMs": 1.437, "totalMs": 79.19, "avgUs": 79.2, "conns": 1,"rep":3,"serverPid":"530292"}
+{"caller":"node","server":"netcore","mode":"graft","pid":533766,"n":1000,"firstMs":16.792,"totalMs":88.267,"avgUs":88.3,"conns":1,"rep":3,"serverPid":"529156"}
+{"caller":"node","server":"netcore","mode":"rest","pid":533797,"n":1000,"firstMs":35.755,"totalMs":299.838,"avgUs":299.8,"conns":2,"rep":3,"serverPid":"530294"}
+{"caller":"node","server":"netcore","mode":"resthttp","pid":533828,"n":1000,"firstMs":8.709,"totalMs":131.422,"avgUs":131.4,"conns":1,"rep":3,"serverPid":"530294"}
+{"caller":"netcore","server":"netcore","mode":"graft","pid":533857,"n":1000,"firstMs":153.032,"totalMs":93.829,"avgUs":93.8,"conns":1,"rep":3,"serverPid":"529156"}
+{"caller":"netcore","server":"netcore","mode":"rest","pid":533890,"n":1000,"firstMs":81.136,"totalMs":67.667,"avgUs":67.7,"conns":1,"rep":3,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "graft", "pid": 533924, "n": 1000, "firstMs": 15.461, "totalMs": 120.193, "avgUs": 120.2, "conns": 1,"rep":3,"serverPid":"529156"}
+{"caller": "python", "server": "netcore", "mode": "rest", "pid": 533953, "n": 1000, "firstMs": 1.854, "totalMs": 438.56, "avgUs": 438.6, "conns": 1,"rep":3,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "resthttp", "pid": 533972, "n": 1000, "firstMs": 1.739, "totalMs": 92.516, "avgUs": 92.5, "conns": 1,"rep":3,"serverPid":"530294"}
+{"caller":"node","server":"python","mode":"graft","pid":533995,"n":1000,"firstMs":16.779,"totalMs":267.852,"avgUs":267.9,"conns":1,"rep":3,"serverPid":"529160"}
+{"caller":"node","server":"python","mode":"rest","pid":534026,"n":1000,"firstMs":35.926,"totalMs":467.078,"avgUs":467.1,"conns":2,"rep":3,"serverPid":"530295"}
+{"caller":"node","server":"python","mode":"resthttp","pid":534059,"n":1000,"firstMs":6.065,"totalMs":236.974,"avgUs":237,"conns":1,"rep":3,"serverPid":"530295"}
+{"caller":"netcore","server":"python","mode":"graft","pid":534088,"n":1000,"firstMs":149.842,"totalMs":184.162,"avgUs":184.2,"conns":1,"rep":3,"serverPid":"529160"}
+{"caller":"netcore","server":"python","mode":"rest","pid":534133,"n":1000,"firstMs":79.479,"totalMs":225.975,"avgUs":226,"conns":1,"rep":3,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "graft", "pid": 534168, "n": 1000, "firstMs": 17.004, "totalMs": 260.763, "avgUs": 260.8, "conns": 1,"rep":3,"serverPid":"529160"}
+{"caller": "python", "server": "python", "mode": "rest", "pid": 534191, "n": 1000, "firstMs": 2.584, "totalMs": 606.838, "avgUs": 606.8, "conns": 1,"rep":3,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "resthttp", "pid": 534216, "n": 1000, "firstMs": 1.959, "totalMs": 231.632, "avgUs": 231.6, "conns": 1,"rep":3,"serverPid":"530295"}
+{"caller":"node","server":"node","mode":"graft","pid":534237,"n":1000,"firstMs":17.82,"totalMs":140.501,"avgUs":140.5,"conns":1,"rep":3,"serverPid":"529162"}
+{"caller":"node","server":"node","mode":"rest","pid":534271,"n":1000,"firstMs":32.8,"totalMs":270.627,"avgUs":270.6,"conns":2,"rep":3,"serverPid":"530296"}
+{"caller":"node","server":"node","mode":"resthttp","pid":534298,"n":1000,"firstMs":5.481,"totalMs":80.439,"avgUs":80.4,"conns":1,"rep":3,"serverPid":"530296"}
+{"caller":"netcore","server":"node","mode":"graft","pid":534327,"n":1000,"firstMs":159.682,"totalMs":127.157,"avgUs":127.2,"conns":1,"rep":3,"serverPid":"529162"}
+{"caller":"netcore","server":"node","mode":"rest","pid":534366,"n":1000,"firstMs":74.573,"totalMs":54.013,"avgUs":54,"conns":1,"rep":3,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "graft", "pid": 534400, "n": 1000, "firstMs": 16.811, "totalMs": 183.073, "avgUs": 183.1, "conns": 1,"rep":3,"serverPid":"529162"}
+{"caller": "python", "server": "node", "mode": "rest", "pid": 534423, "n": 1000, "firstMs": 1.59, "totalMs": 395.036, "avgUs": 395.0, "conns": 1,"rep":3,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "resthttp", "pid": 534446, "n": 1000, "firstMs": 1.59, "totalMs": 79.046, "avgUs": 79.0, "conns": 1,"rep":3,"serverPid":"530296"}
+{"caller":"node","server":"php","mode":"graft","pid":534466,"n":1000,"firstMs":16.78,"totalMs":124.141,"avgUs":124.1,"conns":1,"rep":3,"serverPid":"529166"}
+{"caller":"node","server":"php","mode":"rest","pid":534506,"n":1000,"firstMs":39.104,"totalMs":293.441,"avgUs":293.4,"conns":2,"rep":3,"serverPid":"530360 530363"}
+{"caller":"node","server":"php","mode":"resthttp","pid":534540,"n":1000,"firstMs":6.032,"totalMs":99.221,"avgUs":99.2,"conns":1,"rep":3,"serverPid":"530360 530363"}
+{"caller":"netcore","server":"php","mode":"graft","rep":3,"error":"./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)Unhandled exception. System.ArgumentException: no graft for php   at Program.<Main>$(String[] args) in ./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)"}
+{"caller":"netcore","server":"php","mode":"rest","pid":534589,"n":1000,"firstMs":77.845,"totalMs":92.726,"avgUs":92.7,"conns":1,"rep":3,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "graft", "pid": 534624, "n": 1000, "firstMs": 15.527, "totalMs": 159.036, "avgUs": 159.0, "conns": 1,"rep":3,"serverPid":"529166"}
+{"caller": "python", "server": "php", "mode": "rest", "pid": 534650, "n": 1000, "firstMs": 2.073, "totalMs": 424.479, "avgUs": 424.5, "conns": 1,"rep":3,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "resthttp", "pid": 534669, "n": 1000, "firstMs": 1.717, "totalMs": 101.608, "avgUs": 101.6, "conns": 1,"rep":3,"serverPid":"530360 530363"}
+{"caller":"node","server":"ruby","mode":"graft","pid":534689,"n":1000,"firstMs":17.716,"totalMs":120.723,"avgUs":120.7,"conns":1,"rep":3,"serverPid":"529168"}
+{"caller":"node","server":"ruby","mode":"rest","pid":534720,"n":1000,"firstMs":33.772,"totalMs":319.059,"avgUs":319.1,"conns":2,"rep":3,"serverPid":"530361"}
+{"caller":"node","server":"ruby","mode":"resthttp","pid":534755,"n":1000,"firstMs":6.317,"totalMs":136.671,"avgUs":136.7,"conns":1,"rep":3,"serverPid":"530361"}
+{"caller":"netcore","server":"ruby","mode":"graft","pid":534786,"n":1000,"firstMs":153.004,"totalMs":115.066,"avgUs":115.1,"conns":1,"rep":3,"serverPid":"529168"}
+{"caller":"netcore","server":"ruby","mode":"rest","pid":534821,"n":1000,"firstMs":65.421,"totalMs":176.109,"avgUs":176.1,"conns":1,"rep":3,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "graft", "pid": 534857, "n": 1000, "firstMs": 16.227, "totalMs": 176.162, "avgUs": 176.2, "conns": 1,"rep":3,"serverPid":"529168"}
+{"caller": "python", "server": "ruby", "mode": "rest", "pid": 534880, "n": 1000, "firstMs": 2.37, "totalMs": 504.067, "avgUs": 504.1, "conns": 1,"rep":3,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "resthttp", "pid": 534908, "n": 1000, "firstMs": 2.097, "totalMs": 110.246, "avgUs": 110.2, "conns": 1,"rep":3,"serverPid":"530361"}
+{"caller":"node","server":"java","mode":"graft","pid":534941,"n":1000,"firstMs":16.642,"totalMs":96.82,"avgUs":96.8,"conns":1,"rep":4,"serverPid":"529153"}
+{"caller":"node","server":"java","mode":"rest","pid":534972,"n":1000,"firstMs":31.851,"totalMs":260.441,"avgUs":260.4,"conns":2,"rep":4,"serverPid":"530292"}
+{"caller":"node","server":"java","mode":"resthttp","pid":535003,"n":1000,"firstMs":5.485,"totalMs":81.275,"avgUs":81.3,"conns":1,"rep":4,"serverPid":"530292"}
+{"caller":"netcore","server":"java","mode":"graft","pid":535032,"n":1000,"firstMs":146.636,"totalMs":84.932,"avgUs":84.9,"conns":1,"rep":4,"serverPid":"529153"}
+{"caller":"netcore","server":"java","mode":"rest","pid":535064,"n":1000,"firstMs":84.749,"totalMs":49.961,"avgUs":50,"conns":1,"rep":4,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "graft", "pid": 535098, "n": 1000, "firstMs": 15.49, "totalMs": 130.418, "avgUs": 130.4, "conns": 1,"rep":4,"serverPid":"529153"}
+{"caller": "python", "server": "java", "mode": "rest", "pid": 535127, "n": 1000, "firstMs": 1.613, "totalMs": 378.501, "avgUs": 378.5, "conns": 1,"rep":4,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "resthttp", "pid": 535146, "n": 1000, "firstMs": 1.363, "totalMs": 74.69, "avgUs": 74.7, "conns": 1,"rep":4,"serverPid":"530292"}
+{"caller":"node","server":"netcore","mode":"graft","pid":535169,"n":1000,"firstMs":16.991,"totalMs":96.19,"avgUs":96.2,"conns":1,"rep":4,"serverPid":"529156"}
+{"caller":"node","server":"netcore","mode":"rest","pid":535200,"n":1000,"firstMs":31.346,"totalMs":291.621,"avgUs":291.6,"conns":2,"rep":4,"serverPid":"530294"}
+{"caller":"node","server":"netcore","mode":"resthttp","pid":535227,"n":1000,"firstMs":5.709,"totalMs":94.212,"avgUs":94.2,"conns":1,"rep":4,"serverPid":"530294"}
+{"caller":"netcore","server":"netcore","mode":"graft","pid":535256,"n":1000,"firstMs":161.54,"totalMs":85.039,"avgUs":85,"conns":1,"rep":4,"serverPid":"529156"}
+{"caller":"netcore","server":"netcore","mode":"rest","pid":535295,"n":1000,"firstMs":73.306,"totalMs":63.641,"avgUs":63.6,"conns":1,"rep":4,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "graft", "pid": 535329, "n": 1000, "firstMs": 15.908, "totalMs": 123.44, "avgUs": 123.4, "conns": 1,"rep":4,"serverPid":"529156"}
+{"caller": "python", "server": "netcore", "mode": "rest", "pid": 535352, "n": 1000, "firstMs": 1.972, "totalMs": 447.061, "avgUs": 447.1, "conns": 1,"rep":4,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "resthttp", "pid": 535378, "n": 1000, "firstMs": 1.855, "totalMs": 94.544, "avgUs": 94.5, "conns": 1,"rep":4,"serverPid":"530294"}
+{"caller":"node","server":"python","mode":"graft","pid":535398,"n":1000,"firstMs":17.786,"totalMs":202.422,"avgUs":202.4,"conns":1,"rep":4,"serverPid":"529160"}
+{"caller":"node","server":"python","mode":"rest","pid":535438,"n":1000,"firstMs":33.799,"totalMs":535.837,"avgUs":535.8,"conns":2,"rep":4,"serverPid":"530295"}
+{"caller":"node","server":"python","mode":"resthttp","pid":535472,"n":1000,"firstMs":6.008,"totalMs":238.217,"avgUs":238.2,"conns":1,"rep":4,"serverPid":"530295"}
+{"caller":"netcore","server":"python","mode":"graft","pid":535501,"n":1000,"firstMs":164.299,"totalMs":216.118,"avgUs":216.1,"conns":1,"rep":4,"serverPid":"529160"}
+{"caller":"netcore","server":"python","mode":"rest","pid":535537,"n":1000,"firstMs":79.851,"totalMs":243.188,"avgUs":243.2,"conns":1,"rep":4,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "graft", "pid": 535572, "n": 1000, "firstMs": 16.194, "totalMs": 272.084, "avgUs": 272.1, "conns": 1,"rep":4,"serverPid":"529160"}
+{"caller": "python", "server": "python", "mode": "rest", "pid": 535601, "n": 1000, "firstMs": 2.599, "totalMs": 625.236, "avgUs": 625.2, "conns": 1,"rep":4,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "resthttp", "pid": 535623, "n": 1000, "firstMs": 2.103, "totalMs": 226.599, "avgUs": 226.6, "conns": 1,"rep":4,"serverPid":"530295"}
+{"caller":"node","server":"node","mode":"graft","pid":535643,"n":1000,"firstMs":18.577,"totalMs":140.544,"avgUs":140.5,"conns":1,"rep":4,"serverPid":"529162"}
+{"caller":"node","server":"node","mode":"rest","pid":535688,"n":1000,"firstMs":35.954,"totalMs":266.928,"avgUs":266.9,"conns":2,"rep":4,"serverPid":"530296"}
+{"caller":"node","server":"node","mode":"resthttp","pid":535715,"n":1000,"firstMs":5.557,"totalMs":79.894,"avgUs":79.9,"conns":1,"rep":4,"serverPid":"530296"}
+{"caller":"netcore","server":"node","mode":"graft","pid":535759,"n":1000,"firstMs":165.174,"totalMs":139.097,"avgUs":139.1,"conns":1,"rep":4,"serverPid":"529162"}
+{"caller":"netcore","server":"node","mode":"rest","pid":535801,"n":1000,"firstMs":79.843,"totalMs":56.794,"avgUs":56.8,"conns":1,"rep":4,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "graft", "pid": 535838, "n": 1000, "firstMs": 16.666, "totalMs": 171.363, "avgUs": 171.4, "conns": 1,"rep":4,"serverPid":"529162"}
+{"caller": "python", "server": "node", "mode": "rest", "pid": 535861, "n": 1000, "firstMs": 1.704, "totalMs": 399.898, "avgUs": 399.9, "conns": 1,"rep":4,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "resthttp", "pid": 535881, "n": 1000, "firstMs": 1.39, "totalMs": 73.663, "avgUs": 73.7, "conns": 1,"rep":4,"serverPid":"530296"}
+{"caller":"node","server":"php","mode":"graft","pid":535901,"n":1000,"firstMs":18.537,"totalMs":120.214,"avgUs":120.2,"conns":1,"rep":4,"serverPid":"529166"}
+{"caller":"node","server":"php","mode":"rest","pid":535938,"n":1000,"firstMs":40.868,"totalMs":354.008,"avgUs":354,"conns":2,"rep":4,"serverPid":"530360 530363"}
+{"caller":"node","server":"php","mode":"resthttp","pid":535968,"n":1000,"firstMs":6.232,"totalMs":117.24,"avgUs":117.2,"conns":1,"rep":4,"serverPid":"530360 530363"}
+{"caller":"netcore","server":"php","mode":"graft","rep":4,"error":"./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)Unhandled exception. System.ArgumentException: no graft for php   at Program.<Main>$(String[] args) in ./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)"}
+{"caller":"netcore","server":"php","mode":"rest","pid":536017,"n":1000,"firstMs":85.056,"totalMs":98.464,"avgUs":98.5,"conns":1,"rep":4,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "graft", "pid": 536051, "n": 1000, "firstMs": 16.137, "totalMs": 172.158, "avgUs": 172.2, "conns": 1,"rep":4,"serverPid":"529166"}
+{"caller": "python", "server": "php", "mode": "rest", "pid": 536112, "n": 1000, "firstMs": 1.431, "totalMs": 436.655, "avgUs": 436.7, "conns": 1,"rep":4,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "resthttp", "pid": 536242, "n": 1000, "firstMs": 1.47, "totalMs": 101.788, "avgUs": 101.8, "conns": 1,"rep":4,"serverPid":"530360 530363"}
+{"caller":"node","server":"ruby","mode":"graft","pid":536262,"n":1000,"firstMs":17.633,"totalMs":118.827,"avgUs":118.8,"conns":1,"rep":4,"serverPid":"529168"}
+{"caller":"node","server":"ruby","mode":"rest","pid":536296,"n":1000,"firstMs":32.301,"totalMs":364.739,"avgUs":364.7,"conns":2,"rep":4,"serverPid":"530361"}
+{"caller":"node","server":"ruby","mode":"resthttp","pid":536325,"n":1000,"firstMs":5.784,"totalMs":128.169,"avgUs":128.2,"conns":1,"rep":4,"serverPid":"530361"}
+{"caller":"netcore","server":"ruby","mode":"graft","pid":536365,"n":1000,"firstMs":148.358,"totalMs":117.53,"avgUs":117.5,"conns":1,"rep":4,"serverPid":"529168"}
+{"caller":"netcore","server":"ruby","mode":"rest","pid":536397,"n":1000,"firstMs":72.231,"totalMs":188.151,"avgUs":188.2,"conns":1,"rep":4,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "graft", "pid": 536440, "n": 1000, "firstMs": 16.624, "totalMs": 168.562, "avgUs": 168.6, "conns": 1,"rep":4,"serverPid":"529168"}
+{"caller": "python", "server": "ruby", "mode": "rest", "pid": 536463, "n": 1000, "firstMs": 2.162, "totalMs": 610.498, "avgUs": 610.5, "conns": 1,"rep":4,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "resthttp", "pid": 536489, "n": 1000, "firstMs": 1.668, "totalMs": 122.438, "avgUs": 122.4, "conns": 1,"rep":4,"serverPid":"530361"}
+{"caller":"node","server":"java","mode":"graft","pid":536514,"n":1000,"firstMs":16.42,"totalMs":98.487,"avgUs":98.5,"conns":1,"rep":5,"serverPid":"529153"}
+{"caller":"node","server":"java","mode":"rest","pid":536545,"n":1000,"firstMs":32.588,"totalMs":282.207,"avgUs":282.2,"conns":2,"rep":5,"serverPid":"530292"}
+{"caller":"node","server":"java","mode":"resthttp","pid":536578,"n":1000,"firstMs":5.561,"totalMs":98.888,"avgUs":98.9,"conns":1,"rep":5,"serverPid":"530292"}
+{"caller":"netcore","server":"java","mode":"graft","pid":536607,"n":1000,"firstMs":149.498,"totalMs":106.658,"avgUs":106.7,"conns":1,"rep":5,"serverPid":"529153"}
+{"caller":"netcore","server":"java","mode":"rest","pid":536642,"n":1000,"firstMs":72.884,"totalMs":60.889,"avgUs":60.9,"conns":1,"rep":5,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "graft", "pid": 536676, "n": 1000, "firstMs": 15.427, "totalMs": 124.335, "avgUs": 124.3, "conns": 1,"rep":5,"serverPid":"529153"}
+{"caller": "python", "server": "java", "mode": "rest", "pid": 536699, "n": 1000, "firstMs": 1.504, "totalMs": 374.171, "avgUs": 374.2, "conns": 1,"rep":5,"serverPid":"530292"}
+{"caller": "python", "server": "java", "mode": "resthttp", "pid": 536718, "n": 1000, "firstMs": 1.542, "totalMs": 95.128, "avgUs": 95.1, "conns": 1,"rep":5,"serverPid":"530292"}
+{"caller":"node","server":"netcore","mode":"graft","pid":536744,"n":1000,"firstMs":17.212,"totalMs":92.588,"avgUs":92.6,"conns":1,"rep":5,"serverPid":"529156"}
+{"caller":"node","server":"netcore","mode":"rest","pid":536775,"n":1000,"firstMs":35.816,"totalMs":295.822,"avgUs":295.8,"conns":2,"rep":5,"serverPid":"530294"}
+{"caller":"node","server":"netcore","mode":"resthttp","pid":536811,"n":1000,"firstMs":7.535,"totalMs":103.828,"avgUs":103.8,"conns":1,"rep":5,"serverPid":"530294"}
+{"caller":"netcore","server":"netcore","mode":"graft","pid":536843,"n":1000,"firstMs":159.535,"totalMs":82.22,"avgUs":82.2,"conns":1,"rep":5,"serverPid":"529156"}
+{"caller":"netcore","server":"netcore","mode":"rest","pid":536875,"n":1000,"firstMs":72.206,"totalMs":61.929,"avgUs":61.9,"conns":1,"rep":5,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "graft", "pid": 536909, "n": 1000, "firstMs": 15.934, "totalMs": 113.058, "avgUs": 113.1, "conns": 1,"rep":5,"serverPid":"529156"}
+{"caller": "python", "server": "netcore", "mode": "rest", "pid": 536933, "n": 1000, "firstMs": 2.213, "totalMs": 437.949, "avgUs": 437.9, "conns": 1,"rep":5,"serverPid":"530294"}
+{"caller": "python", "server": "netcore", "mode": "resthttp", "pid": 536958, "n": 1000, "firstMs": 2.279, "totalMs": 96.98, "avgUs": 97.0, "conns": 1,"rep":5,"serverPid":"530294"}
+{"caller":"node","server":"python","mode":"graft","pid":536978,"n":1000,"firstMs":16.749,"totalMs":252.047,"avgUs":252,"conns":1,"rep":5,"serverPid":"529160"}
+{"caller":"node","server":"python","mode":"rest","pid":537012,"n":1000,"firstMs":32.876,"totalMs":460.793,"avgUs":460.8,"conns":2,"rep":5,"serverPid":"530295"}
+{"caller":"node","server":"python","mode":"resthttp","pid":537039,"n":1000,"firstMs":6.622,"totalMs":231.501,"avgUs":231.5,"conns":1,"rep":5,"serverPid":"530295"}
+{"caller":"netcore","server":"python","mode":"graft","pid":537068,"n":1000,"firstMs":152.948,"totalMs":179.297,"avgUs":179.3,"conns":1,"rep":5,"serverPid":"529160"}
+{"caller":"netcore","server":"python","mode":"rest","pid":537107,"n":1000,"firstMs":77.227,"totalMs":227.377,"avgUs":227.4,"conns":1,"rep":5,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "graft", "pid": 537145, "n": 1000, "firstMs": 16.543, "totalMs": 287.282, "avgUs": 287.3, "conns": 1,"rep":5,"serverPid":"529160"}
+{"caller": "python", "server": "python", "mode": "rest", "pid": 537168, "n": 1000, "firstMs": 2.531, "totalMs": 598.415, "avgUs": 598.4, "conns": 1,"rep":5,"serverPid":"530295"}
+{"caller": "python", "server": "python", "mode": "resthttp", "pid": 537202, "n": 1000, "firstMs": 6.846, "totalMs": 211.992, "avgUs": 212.0, "conns": 1,"rep":5,"serverPid":"530295"}
+{"caller":"node","server":"node","mode":"graft","pid":537222,"n":1000,"firstMs":18.576,"totalMs":141.713,"avgUs":141.7,"conns":1,"rep":5,"serverPid":"529162"}
+{"caller":"node","server":"node","mode":"rest","pid":537254,"n":1000,"firstMs":34.288,"totalMs":257.961,"avgUs":258,"conns":2,"rep":5,"serverPid":"530296"}
+{"caller":"node","server":"node","mode":"resthttp","pid":537285,"n":1000,"firstMs":5.311,"totalMs":99.041,"avgUs":99,"conns":1,"rep":5,"serverPid":"530296"}
+{"caller":"netcore","server":"node","mode":"graft","pid":537314,"n":1000,"firstMs":147.727,"totalMs":124.271,"avgUs":124.3,"conns":1,"rep":5,"serverPid":"529162"}
+{"caller":"netcore","server":"node","mode":"rest","pid":537347,"n":1000,"firstMs":73.747,"totalMs":55.576,"avgUs":55.6,"conns":1,"rep":5,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "graft", "pid": 537381, "n": 1000, "firstMs": 15.142, "totalMs": 192.497, "avgUs": 192.5, "conns": 1,"rep":5,"serverPid":"529162"}
+{"caller": "python", "server": "node", "mode": "rest", "pid": 537410, "n": 1000, "firstMs": 1.949, "totalMs": 384.766, "avgUs": 384.8, "conns": 1,"rep":5,"serverPid":"530296"}
+{"caller": "python", "server": "node", "mode": "resthttp", "pid": 537430, "n": 1000, "firstMs": 1.623, "totalMs": 75.141, "avgUs": 75.1, "conns": 1,"rep":5,"serverPid":"530296"}
+{"caller":"node","server":"php","mode":"graft","pid":537453,"n":1000,"firstMs":16.976,"totalMs":120.872,"avgUs":120.9,"conns":1,"rep":5,"serverPid":"529166"}
+{"caller":"node","server":"php","mode":"rest","pid":537484,"n":1000,"firstMs":36.614,"totalMs":283.891,"avgUs":283.9,"conns":2,"rep":5,"serverPid":"530360 530363"}
+{"caller":"node","server":"php","mode":"resthttp","pid":537511,"n":1000,"firstMs":6.176,"totalMs":103.745,"avgUs":103.7,"conns":1,"rep":5,"serverPid":"530360 530363"}
+{"caller":"netcore","server":"php","mode":"graft","rep":5,"error":"./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)Unhandled exception. System.ArgumentException: no graft for php   at Program.<Main>$(String[] args) in ./callers/netcore/Program.cs:line 30   at Program.<Main>(String[] args)"}
+{"caller":"netcore","server":"php","mode":"rest","pid":537560,"n":1000,"firstMs":69.076,"totalMs":91.099,"avgUs":91.1,"conns":1,"rep":5,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "graft", "pid": 537600, "n": 1000, "firstMs": 17.04, "totalMs": 162.278, "avgUs": 162.3, "conns": 1,"rep":5,"serverPid":"529166"}
+{"caller": "python", "server": "php", "mode": "rest", "pid": 537631, "n": 1000, "firstMs": 2.0, "totalMs": 413.133, "avgUs": 413.1, "conns": 1,"rep":5,"serverPid":"530360 530363"}
+{"caller": "python", "server": "php", "mode": "resthttp", "pid": 537653, "n": 1000, "firstMs": 1.499, "totalMs": 102.815, "avgUs": 102.8, "conns": 1,"rep":5,"serverPid":"530360 530363"}
+{"caller":"node","server":"ruby","mode":"graft","pid":537673,"n":1000,"firstMs":17.814,"totalMs":127.191,"avgUs":127.2,"conns":1,"rep":5,"serverPid":"529168"}
+{"caller":"node","server":"ruby","mode":"rest","pid":537704,"n":1000,"firstMs":31.266,"totalMs":350.642,"avgUs":350.6,"conns":2,"rep":5,"serverPid":"530361"}
+{"caller":"node","server":"ruby","mode":"resthttp","pid":537733,"n":1000,"firstMs":5.763,"totalMs":123.703,"avgUs":123.7,"conns":1,"rep":5,"serverPid":"530361"}
+{"caller":"netcore","server":"ruby","mode":"graft","pid":537770,"n":1000,"firstMs":141.202,"totalMs":113.924,"avgUs":113.9,"conns":1,"rep":5,"serverPid":"529168"}
+{"caller":"netcore","server":"ruby","mode":"rest","pid":537803,"n":1000,"firstMs":76.374,"totalMs":203.954,"avgUs":204,"conns":1,"rep":5,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "graft", "pid": 537842, "n": 1000, "firstMs": 16.576, "totalMs": 154.733, "avgUs": 154.7, "conns": 1,"rep":5,"serverPid":"529168"}
+{"caller": "python", "server": "ruby", "mode": "rest", "pid": 537865, "n": 1000, "firstMs": 2.216, "totalMs": 562.299, "avgUs": 562.3, "conns": 1,"rep":5,"serverPid":"530361"}
+{"caller": "python", "server": "ruby", "mode": "resthttp", "pid": 537892, "n": 1000, "firstMs": 1.66, "totalMs": 109.658, "avgUs": 109.7, "conns": 1,"rep":5,"serverPid":"530361"}

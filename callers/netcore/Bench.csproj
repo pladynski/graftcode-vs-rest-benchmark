@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="graft.maven.groupid_bench_artifactid_benchjava" Version="1.0.0" />
+    <PackageReference Include="graft.npm.benchnode" Version="1.0.0" />
+    <PackageReference Include="graft.nuget.benchnet" Version="1.0.0" />
+    <PackageReference Include="graft.pypi.benchpy" Version="1.0.0" />
+    <PackageReference Include="graft.rubygems.calc" Version="0.0.0" />
+    <PackageReference Include="graft.packagist.vendor_bench_packagename_benchphpv" Version="1.0.1" />
+  </ItemGroup>
+
+</Project>

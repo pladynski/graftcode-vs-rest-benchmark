@@ -1,0 +1,26 @@
+worker_processes 1;
+pid /tmp/bench-nginx.pid;
+error_log /tmp/bench-nginx-error.log;
+daemon off;
+events { worker_connections 1024; }
+http {
+  access_log off;
+  client_body_temp_path /tmp/bench-nginx-body;
+  fastcgi_temp_path /tmp/bench-nginx-fcgi;
+  proxy_temp_path /tmp/bench-nginx-proxy;
+  uwsgi_temp_path /tmp/bench-nginx-uwsgi;
+  scgi_temp_path /tmp/bench-nginx-scgi;
+  keepalive_timeout 65;
+  keepalive_requests 100000;
+  upstream fpm { server unix:/tmp/bench-php-fpm.sock; keepalive 4; }
+  server {
+    listen 127.0.0.1:47305;
+    listen [::1]:47305;
+    location = /add {
+      include /etc/nginx/fastcgi_params;
+      fastcgi_param SCRIPT_FILENAME @REST_PHP_DIR@/index.php;
+      fastcgi_keep_conn on;
+      fastcgi_pass fpm;
+    }
+  }
+}

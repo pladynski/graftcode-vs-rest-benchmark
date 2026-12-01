@@ -1,0 +1,25 @@
+{"caller":"netcore","server":"php","mode":"graft","pid":577063,"n":1000,"firstMs":151.417,"totalMs":143.499,"avgUs":143.5,"conns":1,"label":"netcore-graft-php-array","rep":1,"serverPid":"576273"}
+{"caller":"netcore","server":"php","mode":"rest","pid":577092,"n":1000,"firstMs":78.781,"totalMs":85.815,"avgUs":85.8,"conns":1,"label":"netcore-rest-php","rep":1,"serverPid":"576562 576565"}
+{"caller":"node","server":"php","mode":"graft","pid":577121,"n":1000,"firstMs":18.778,"totalMs":162.344,"avgUs":162.3,"conns":1,"label":"node-graft-php-scalar","rep":1,"serverPid":"572563"}
+{"caller":"node","server":"php","mode":"graft","pid":577148,"n":1000,"firstMs":17.437,"totalMs":148.471,"avgUs":148.5,"conns":1,"label":"node-graft-php-array","rep":1,"serverPid":"576273"}
+{"caller":"node","server":"php","mode":"rest","pid":577181,"n":1000,"firstMs":48.608,"totalMs":363.008,"avgUs":363,"conns":2,"label":"node-rest-php","rep":1,"serverPid":"576562 576565"}
+{"caller":"netcore","server":"php","mode":"graft","pid":577211,"n":1000,"firstMs":173.662,"totalMs":112.027,"avgUs":112,"conns":1,"label":"netcore-graft-php-array","rep":2,"serverPid":"576273"}
+{"caller":"netcore","server":"php","mode":"rest","pid":577241,"n":1000,"firstMs":73.599,"totalMs":93.134,"avgUs":93.1,"conns":1,"label":"netcore-rest-php","rep":2,"serverPid":"576562 576565"}
+{"caller":"node","server":"php","mode":"graft","pid":577269,"n":1000,"firstMs":16.814,"totalMs":143.771,"avgUs":143.8,"conns":1,"label":"node-graft-php-scalar","rep":2,"serverPid":"572563"}
+{"caller":"node","server":"php","mode":"graft","pid":577296,"n":1000,"firstMs":17.764,"totalMs":128.151,"avgUs":128.2,"conns":1,"label":"node-graft-php-array","rep":2,"serverPid":"576273"}
+{"caller":"node","server":"php","mode":"rest","pid":577328,"n":1000,"firstMs":37.238,"totalMs":406.391,"avgUs":406.4,"conns":2,"label":"node-rest-php","rep":2,"serverPid":"576562 576565"}
+{"caller":"netcore","server":"php","mode":"graft","pid":577351,"n":1000,"firstMs":166.694,"totalMs":120.589,"avgUs":120.6,"conns":1,"label":"netcore-graft-php-array","rep":3,"serverPid":"576273"}
+{"caller":"netcore","server":"php","mode":"rest","pid":577378,"n":1000,"firstMs":85.829,"totalMs":95.1,"avgUs":95.1,"conns":1,"label":"netcore-rest-php","rep":3,"serverPid":"576562 576565"}
+{"caller":"node","server":"php","mode":"graft","pid":577409,"n":1000,"firstMs":18.839,"totalMs":162.782,"avgUs":162.8,"conns":1,"label":"node-graft-php-scalar","rep":3,"serverPid":"572563"}
+{"caller":"node","server":"php","mode":"graft","pid":577436,"n":1000,"firstMs":18.569,"totalMs":121.876,"avgUs":121.9,"conns":1,"label":"node-graft-php-array","rep":3,"serverPid":"576273"}
+{"caller":"node","server":"php","mode":"rest","pid":577462,"n":1000,"firstMs":34.699,"totalMs":330.609,"avgUs":330.6,"conns":2,"label":"node-rest-php","rep":3,"serverPid":"576562 576565"}
+{"caller":"netcore","server":"php","mode":"graft","pid":577490,"n":1000,"firstMs":150.533,"totalMs":133.618,"avgUs":133.6,"conns":1,"label":"netcore-graft-php-array","rep":4,"serverPid":"576273"}
+{"caller":"netcore","server":"php","mode":"rest","pid":577516,"n":1000,"firstMs":72.449,"totalMs":112.014,"avgUs":112,"conns":1,"label":"netcore-rest-php","rep":4,"serverPid":"576562 576565"}
+{"caller":"node","server":"php","mode":"graft","pid":577544,"n":1000,"firstMs":17.501,"totalMs":111.862,"avgUs":111.9,"conns":1,"label":"node-graft-php-scalar","rep":4,"serverPid":"572563"}
+{"caller":"node","server":"php","mode":"graft","pid":577574,"n":1000,"firstMs":21.943,"totalMs":135.86,"avgUs":135.9,"conns":1,"label":"node-graft-php-array","rep":4,"serverPid":"576273"}
+{"caller":"node","server":"php","mode":"rest","pid":577608,"n":1000,"firstMs":35.552,"totalMs":400.786,"avgUs":400.8,"conns":2,"label":"node-rest-php","rep":4,"serverPid":"576562 576565"}
+{"caller":"netcore","server":"php","mode":"graft","pid":577636,"n":1000,"firstMs":165.293,"totalMs":137.874,"avgUs":137.9,"conns":1,"label":"netcore-graft-php-array","rep":5,"serverPid":"576273"}
+{"caller":"netcore","server":"php","mode":"rest","pid":577662,"n":1000,"firstMs":87.315,"totalMs":104.645,"avgUs":104.6,"conns":1,"label":"netcore-rest-php","rep":5,"serverPid":"576562 576565"}
+{"caller":"node","server":"php","mode":"graft","pid":577690,"n":1000,"firstMs":20.797,"totalMs":134.275,"avgUs":134.3,"conns":1,"label":"node-graft-php-scalar","rep":5,"serverPid":"572563"}
+{"caller":"node","server":"php","mode":"graft","pid":577720,"n":1000,"firstMs":22.294,"totalMs":131.364,"avgUs":131.4,"conns":1,"label":"node-graft-php-array","rep":5,"serverPid":"576273"}
+{"caller":"node","server":"php","mode":"rest","pid":577746,"n":1000,"firstMs":47.419,"totalMs":364.856,"avgUs":364.9,"conns":2,"label":"node-rest-php","rep":5,"serverPid":"576562 576565"}

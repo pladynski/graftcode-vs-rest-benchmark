@@ -1,0 +1,11 @@
+version: "3"
+server:
+  command: "php worker.php"
+grpc:
+  listen: "tcp://127.0.0.1:47505"
+  proto:
+    - "../../proto/bench.proto"
+  pool:
+    num_workers: 4
+logs:
+  level: warn

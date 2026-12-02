@@ -1,0 +1,36 @@
+[2026-12-02 01:55:38 CET] tools + build
+[2026-12-02 01:55:53 CET] gg java pid=619761 ws=:47101 h2=:47401 (619761)
+[2026-12-02 01:55:53 CET] gg netcore pid=619763 ws=:47102 h2=:47402 (619763)
+[2026-12-02 01:56:01 CET] gg python pid=619766 ws=:47103 h2=:47403 (619766)
+[2026-12-02 01:56:01 CET] gg node pid=619769 ws=:47104 h2=:47404 (619769)
+[2026-12-02 01:56:01 CET] gg php pid=619772 ws=:47105 h2=:47405 (619772)
+[2026-12-02 01:56:01 CET] gg ruby pid=619778 ws=:47106 h2=:47406 (619778)
+[2026-12-02 01:56:01 CET] gg phpv pid=619775 ws=:47107 h2=:47407 (619775)
+[2026-12-02 01:56:01 CET] install grafts
+[2026-12-02 01:56:46 CET] python graft for php: parameters renamed to (a, b)
+[2026-12-02 01:57:07 CET] start gRPC servers + proxies
+[2026-12-02 01:57:15 CET] server 1: grpc :47501 pid=621498  envoy :47601 pid=621539  grpcwebproxy :47701 pid=621538
+[2026-12-02 01:57:15 CET] server 2: grpc :47502 pid=621500  envoy :47602 pid=621539  grpcwebproxy :47702 pid=621540
+[2026-12-02 01:57:15 CET] server 3: grpc :47503 pid=621501  envoy :47603 pid=621539  grpcwebproxy :47703 pid=621541
+[2026-12-02 01:57:15 CET] server 4: grpc :47504 pid=621504  envoy :47604 pid=621539  grpcwebproxy :47704 pid=621542
+[2026-12-02 01:57:15 CET] server 5: grpc :47505 pid=621505  envoy :47605 pid=621539  grpcwebproxy :47705 pid=621543
+[2026-12-02 01:57:15 CET] server 6: grpc :47506 pid=621507  envoy :47606 pid=621539  grpcwebproxy :47706 pid=621544
+[2026-12-02 01:57:16 CET] rep 1
+[2026-12-02 01:58:15 CET] rep 2
+[2026-12-02 01:59:13 CET] rep 3
+[2026-12-02 02:00:08 CET] rep 4
+[2026-12-02 02:01:07 CET] rep 5
+[2026-12-02 02:02:05 CET] strace node->java gc-ws: connect() lines to :47101 = 1 (EINPROGRESS/0: 1)  {"caller":"node","server":"java","mode":"graft","pid":635011,"n":1000,"firstMs":29.397,"totalMs":175.243,"avgUs":175.2,"conns":1}
+[2026-12-02 02:02:05 CET] strace node->java gc-h2: connect() lines to :47401 = 1 (EINPROGRESS/0: 1)  {"caller":"node","server":"java","mode":"graft","pid":635043,"n":1000,"firstMs":19.541,"totalMs":341.147,"avgUs":341.1,"conns":1}
+[2026-12-02 02:02:06 CET] strace node->java grpc: connect() lines to :47501 = 1 (EINPROGRESS/0: 1)  {"caller":"node","server":"java","mode":"grpc","pid":635225,"n":1000,"firstMs":28.034,"totalMs":354.178,"avgUs":354.2,"conns":1}
+[2026-12-02 02:02:07 CET] strace node->java grpcweb: connect() lines to :47601 = 1 (EINPROGRESS/0: 1)  {"caller":"node","server":"java","mode":"grpcweb","pid":635261,"n":1000,"firstMs":20.568,"totalMs":845.197,"avgUs":845.2,"conns":1}
+[2026-12-02 02:02:10 CET] strace node->java grpcws: connect() lines to :47701 = 1051 (EINPROGRESS/0: 1051)  {"caller":"node","server":"java","mode":"grpcws","pid":635290,"n":1000,"firstMs":56.412,"totalMs":1935.481,"avgUs":1935.5,"conns":0}
+[2026-12-02 02:02:10 CET] strace netcore->java gc-ws: connect() lines to :47101 = 1 (EINPROGRESS/0: 1)  {"caller":"netcore","server":"java","mode":"graft","pid":635335,"n":1000,"firstMs":226.056,"totalMs":334.988,"avgUs":335,"conns":1}
+[2026-12-02 02:02:11 CET] strace netcore->java gc-h2: connect() lines to :47401 = 1 (EINPROGRESS/0: 1)  {"caller":"netcore","server":"java","mode":"graft","pid":635378,"n":1000,"firstMs":239.599,"totalMs":483.958,"avgUs":484,"conns":1}
+[2026-12-02 02:02:12 CET] strace netcore->java grpc: connect() lines to :47501 = 1 (EINPROGRESS/0: 1)  {"caller":"netcore","server":"java","mode":"grpc","pid":635413,"n":1000,"firstMs":125.854,"totalMs":396.352,"avgUs":396.4,"conns":1}
+[2026-12-02 02:02:13 CET] strace netcore->java grpcweb: connect() lines to :47601 = 1 (EINPROGRESS/0: 1)  {"caller":"netcore","server":"java","mode":"grpcweb","pid":635457,"n":1000,"firstMs":111.994,"totalMs":379.058,"avgUs":379.1,"conns":1}
+[2026-12-02 02:02:14 CET] strace python->java gc-ws: connect() lines to :47101 = 3 (EINPROGRESS/0: 3)  {"caller": "python", "server": "java", "mode": "graft", "pid": 635493, "n": 1000, "firstMs": 36.208, "totalMs": 292.666, "avgUs": 292.7, "conns": 1}
+[2026-12-02 02:02:15 CET] strace python->java gc-h2: connect() lines to :47401 = 1 (EINPROGRESS/0: 1)  {"caller": "python", "server": "java", "mode": "graft", "pid": 635523, "n": 1000, "firstMs": 32.296, "totalMs": 723.946, "avgUs": 723.9, "conns": 1}
+[2026-12-02 02:02:16 CET] strace python->java grpc: connect() lines to :47501 = 1 (EINPROGRESS/0: 1)  {"caller": "python", "server": "java", "mode": "grpc", "pid": 635546, "n": 1000, "firstMs": 5.166, "totalMs": 397.956, "avgUs": 398.0, "conns": 1}
+[2026-12-02 02:02:17 CET] strace python->java grpcweb: connect() lines to :47601 = 1 (EINPROGRESS/0: 1)  {"caller": "python", "server": "java", "mode": "grpcweb", "pid": 635588, "n": 1000, "firstMs": 4.68, "totalMs": 745.536, "avgUs": 745.5, "conns": 1}
+[2026-12-02 02:02:17 CET] done: /workspace/graftcode-vs-rest-benchmark/grpc/logs/run-20261202-015538

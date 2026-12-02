@@ -1,0 +1,17 @@
+date: 2026-12-02 01:57:15 CET
+cpu: Intel(R) Xeon(R) Processor, 8 vCPU
+kernel: 6.12.113+
+loadavg before: 1.01 1.15 0.98 2/1502 621846
+gg: 1.5.1
+node: v24.22.1  hypertube-nodejs-sdk: 3.2.2
+node caller libs: @bufbuild/protobuf@2.17.0 @bufbuild/protoc-gen-es@2.17.0 @connectrpc/connect-node@2.3.0 @connectrpc/connect@2.3.0 @grpc/grpc-js@1.14.7 @grpc/proto-loader@0.7.15 @improbable-eng/grpc-web@0.15.0
+node server libs: @grpc/grpc-js@1.14.7 @grpc/proto-loader@0.7.15
+dotnet: 8.0.30 8.0.34  caller pkgs: google.protobuf/3.36.2 grpc.core.api/2.85.0 grpc.net.client/2.85.0 grpc.net.client.web/2.85.0 grpc.net.common/2.85.0 grpc.tools/2.86.0 hypertube.netcore.core/3.2.1 hypertube.netcore.sdk/3.2.1 hypertube.netcore.utils/3.2.1
+dotnet server: "Grpc.AspNetCore/2.85.0"
+python: Python 3.13.5  caller: grpcio 1.86.0 h2 4.4.1 hypertube-python-sdk 3.2.2 protobuf 7.36.2 sonora 0.2.3 urllib3 1.26.20
+python server: grpcio 1.86.0 protobuf 7.36.2
+java: openjdk version "21.0.13.1" 2026-11-17  grpc-java: 1.86.0
+php: gg PHP 8.5.13 ZTS; gRPC server PHP 8.4.28 on rr version 3.3.1, google/protobuf@4.33.6 spiral/roadrunner-grpc@3.8.1
+ruby: ruby 3.3.14  grpc gem: 1.86.0
+envoy: 1.40.2  grpcwebproxy: v0.15.0 (improbable-eng)  protoc: libprotoc 36.2
+loadavg after: 2.12 1.52 1.17 1/1545 635603

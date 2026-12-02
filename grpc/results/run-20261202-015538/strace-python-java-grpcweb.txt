@@ -1,0 +1,1 @@
+635588 connect(3, {sa_family=AF_INET, sin_port=htons(47601), sin_addr=inet_addr("127.0.0.1")}, 16) = 0

@@ -1,0 +1,390 @@
+{"caller":"node","server":"java","mode":"gc-ws","pid":622012,"n":1000,"firstMs":30.009,"totalMs":221.622,"avgUs":221.6,"conns":1,"rep":1,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"gc-h2","pid":622053,"n":1000,"firstMs":17.908,"totalMs":285.692,"avgUs":285.7,"conns":1,"rep":1,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"grpc","pid":622087,"n":1000,"firstMs":62.427,"totalMs":690.782,"avgUs":690.8,"conns":1,"rep":1,"serverPid":"621498"}
+{"caller":"node","server":"java","mode":"grpcweb","pid":622117,"n":1000,"firstMs":29.953,"totalMs":973.321,"avgUs":973.3,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"grpcws","pid":622152,"n":1000,"firstMs":48.891,"totalMs":1349.684,"avgUs":1349.7,"conns":0,"rep":1,"serverPid":"621538"}
+{"caller":"netcore","server":"java","mode":"gc-ws","pid":622201,"n":1000,"firstMs":193.408,"totalMs":131.044,"avgUs":131,"conns":1,"rep":1,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"gc-h2","pid":622231,"n":1000,"firstMs":211.377,"totalMs":258.11,"avgUs":258.1,"conns":1,"rep":1,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"grpc","pid":622262,"n":1000,"firstMs":86.454,"totalMs":235.953,"avgUs":236,"conns":1,"rep":1,"serverPid":"621498"}
+{"caller":"netcore","server":"java","mode":"grpcweb","pid":622301,"n":1000,"firstMs":82.47,"totalMs":342.25,"avgUs":342.2,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller": "python", "server": "java", "mode":"gc-ws", "pid": 622347, "n": 1000, "firstMs": 20.452, "totalMs": 204.439, "avgUs": 204.4, "conns": 1,"rep":1,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"gc-h2", "pid": 622367, "n": 1000, "firstMs": 20.196, "totalMs": 473.36, "avgUs": 473.4, "conns": 1,"rep":1,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"grpc", "pid": 622392, "n": 1000, "firstMs": 9.616, "totalMs": 154.257, "avgUs": 154.3, "conns": 1,"rep":1,"serverPid":"621498"}
+{"caller": "python", "server": "java", "mode":"grpcweb", "pid": 622419, "n": 1000, "firstMs": 4.223, "totalMs": 523.477, "avgUs": 523.5, "conns": 1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"gc-ws","pid":622450,"n":1000,"firstMs":29.795,"totalMs":199.743,"avgUs":199.7,"conns":1,"rep":1,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"gc-h2","pid":622481,"n":1000,"firstMs":17.034,"totalMs":252.482,"avgUs":252.5,"conns":1,"rep":1,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"grpc","pid":622511,"n":1000,"firstMs":77.782,"totalMs":390.481,"avgUs":390.5,"conns":1,"rep":1,"serverPid":"621500"}
+{"caller":"node","server":"netcore","mode":"grpcweb","pid":622546,"n":1000,"firstMs":15.561,"totalMs":930.921,"avgUs":930.9,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"grpcws","pid":622571,"n":1000,"firstMs":45.601,"totalMs":1359.439,"avgUs":1359.4,"conns":0,"rep":1,"serverPid":"621540"}
+{"caller":"netcore","server":"netcore","mode":"gc-ws","pid":622615,"n":1000,"firstMs":179.992,"totalMs":130.684,"avgUs":130.7,"conns":1,"rep":1,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"gc-h2","pid":622652,"n":1000,"firstMs":261.012,"totalMs":327.686,"avgUs":327.7,"conns":1,"rep":1,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"grpc","pid":622693,"n":1000,"firstMs":84.369,"totalMs":201.232,"avgUs":201.2,"conns":1,"rep":1,"serverPid":"621500"}
+{"caller":"netcore","server":"netcore","mode":"grpcweb","pid":622724,"n":1000,"firstMs":79.553,"totalMs":342.18,"avgUs":342.2,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller": "python", "server": "netcore", "mode":"gc-ws", "pid": 622756, "n": 1000, "firstMs": 23.211, "totalMs": 173.769, "avgUs": 173.8, "conns": 1,"rep":1,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"gc-h2", "pid": 622783, "n": 1000, "firstMs": 22.576, "totalMs": 525.949, "avgUs": 525.9, "conns": 1,"rep":1,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"grpc", "pid": 622806, "n": 1000, "firstMs": 2.935, "totalMs": 178.157, "avgUs": 178.2, "conns": 1,"rep":1,"serverPid":"621500"}
+{"caller": "python", "server": "netcore", "mode":"grpcweb", "pid": 622833, "n": 1000, "firstMs": 3.045, "totalMs": 412.946, "avgUs": 412.9, "conns": 1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"gc-ws","pid":622852,"n":1000,"firstMs":24.118,"totalMs":311.162,"avgUs":311.2,"conns":1,"rep":1,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"gc-h2","pid":622888,"n":1000,"firstMs":18.728,"totalMs":529.028,"avgUs":529,"conns":1,"rep":1,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"grpc","pid":622928,"n":1000,"firstMs":23.181,"totalMs":473.163,"avgUs":473.2,"conns":1,"rep":1,"serverPid":"621501"}
+{"caller":"node","server":"python","mode":"grpcweb","pid":622956,"n":1000,"firstMs":17.113,"totalMs":1181.669,"avgUs":1181.7,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"grpcws","pid":622990,"n":1000,"firstMs":43.461,"totalMs":1532.106,"avgUs":1532.1,"conns":0,"rep":1,"serverPid":"621541"}
+{"caller":"netcore","server":"python","mode":"gc-ws","pid":623031,"n":1000,"firstMs":191.964,"totalMs":304.895,"avgUs":304.9,"conns":1,"rep":1,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"gc-h2","pid":623069,"n":1000,"firstMs":168.667,"totalMs":449.116,"avgUs":449.1,"conns":1,"rep":1,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"grpc","pid":623110,"n":1000,"firstMs":86.948,"totalMs":414.714,"avgUs":414.7,"conns":1,"rep":1,"serverPid":"621501"}
+{"caller":"netcore","server":"python","mode":"grpcweb","pid":623141,"n":1000,"firstMs":76.147,"totalMs":414.11,"avgUs":414.1,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller": "python", "server": "python", "mode":"gc-ws", "pid": 623174, "n": 1000, "firstMs": 19.741, "totalMs": 343.31, "avgUs": 343.3, "conns": 1,"rep":1,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"gc-h2", "pid": 623204, "n": 1000, "firstMs": 21.321, "totalMs": 657.269, "avgUs": 657.3, "conns": 1,"rep":1,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"grpc", "pid": 623223, "n": 1000, "firstMs": 2.708, "totalMs": 350.228, "avgUs": 350.2, "conns": 1,"rep":1,"serverPid":"621501"}
+{"caller": "python", "server": "python", "mode":"grpcweb", "pid": 623251, "n": 1000, "firstMs": 3.774, "totalMs": 639.238, "avgUs": 639.2, "conns": 1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"gc-ws","pid":623287,"n":1000,"firstMs":25.353,"totalMs":296.251,"avgUs":296.3,"conns":1,"rep":1,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"gc-h2","pid":623318,"n":1000,"firstMs":17.44,"totalMs":502.723,"avgUs":502.7,"conns":1,"rep":1,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"grpc","pid":623347,"n":1000,"firstMs":24.207,"totalMs":318.741,"avgUs":318.7,"conns":1,"rep":1,"serverPid":"621504"}
+{"caller":"node","server":"node","mode":"grpcweb","pid":623378,"n":1000,"firstMs":18.557,"totalMs":983.322,"avgUs":983.3,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"grpcws","pid":623406,"n":1000,"firstMs":45.001,"totalMs":1502.056,"avgUs":1502.1,"conns":0,"rep":1,"serverPid":"621542"}
+{"caller":"netcore","server":"node","mode":"gc-ws","pid":623448,"n":1000,"firstMs":175.51,"totalMs":235.358,"avgUs":235.4,"conns":1,"rep":1,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"gc-h2","pid":623491,"n":1000,"firstMs":173.996,"totalMs":414.81,"avgUs":414.8,"conns":1,"rep":1,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"grpc","pid":623525,"n":1000,"firstMs":86.089,"totalMs":264.77,"avgUs":264.8,"conns":1,"rep":1,"serverPid":"621504"}
+{"caller":"netcore","server":"node","mode":"grpcweb","pid":623557,"n":1000,"firstMs":75.976,"totalMs":342.02,"avgUs":342,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller": "python", "server": "node", "mode":"gc-ws", "pid": 623590, "n": 1000, "firstMs": 22.926, "totalMs": 277.951, "avgUs": 278.0, "conns": 1,"rep":1,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"gc-h2", "pid": 623617, "n": 1000, "firstMs": 19.633, "totalMs": 649.747, "avgUs": 649.7, "conns": 1,"rep":1,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"grpc", "pid": 623648, "n": 1000, "firstMs": 2.97, "totalMs": 234.226, "avgUs": 234.2, "conns": 1,"rep":1,"serverPid":"621504"}
+{"caller": "python", "server": "node", "mode":"grpcweb", "pid": 623674, "n": 1000, "firstMs": 3.508, "totalMs": 457.808, "avgUs": 457.8, "conns": 1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"gc-ws","pid":623701,"n":1000,"firstMs":22.826,"totalMs":172.757,"avgUs":172.8,"conns":1,"rep":1,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"gc-h2","pid":623742,"n":1000,"firstMs":16.829,"totalMs":274.207,"avgUs":274.2,"conns":1,"rep":1,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"grpc","pid":623772,"n":1000,"firstMs":29.714,"totalMs":476.072,"avgUs":476.1,"conns":1,"rep":1,"serverPid":"621505"}
+{"caller":"node","server":"php","mode":"grpcweb","pid":623801,"n":1000,"firstMs":14.81,"totalMs":1047.714,"avgUs":1047.7,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"grpcws","pid":623835,"n":1000,"firstMs":46.464,"totalMs":1611.592,"avgUs":1611.6,"conns":0,"rep":1,"serverPid":"621543"}
+{"caller":"netcore","server":"php","mode":"gc-ws","pid":623877,"n":1000,"firstMs":186.549,"totalMs":149.805,"avgUs":149.8,"conns":1,"rep":1,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"gc-h2","pid":623915,"n":1000,"firstMs":192.647,"totalMs":226.67,"avgUs":226.7,"conns":1,"rep":1,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"grpc","pid":623952,"n":1000,"firstMs":83.286,"totalMs":315.008,"avgUs":315,"conns":1,"rep":1,"serverPid":"621505"}
+{"caller":"netcore","server":"php","mode":"grpcweb","pid":623986,"n":1000,"firstMs":74.292,"totalMs":430.135,"avgUs":430.1,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller": "python", "server": "php", "mode":"gc-ws", "pid": 624018, "n": 1000, "firstMs": 19.972, "totalMs": 197.43, "avgUs": 197.4, "conns": 1,"rep":1,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"gc-h2", "pid": 624038, "n": 1000, "firstMs": 21.365, "totalMs": 479.849, "avgUs": 479.8, "conns": 1,"rep":1,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"grpc", "pid": 624069, "n": 1000, "firstMs": 1.871, "totalMs": 310.915, "avgUs": 310.9, "conns": 1,"rep":1,"serverPid":"621505"}
+{"caller": "python", "server": "php", "mode":"grpcweb", "pid": 624095, "n": 1000, "firstMs": 3.984, "totalMs": 769.901, "avgUs": 769.9, "conns": 1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"gc-ws","pid":624256,"n":1000,"firstMs":22.401,"totalMs":175.25,"avgUs":175.3,"conns":1,"rep":1,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"gc-h2","pid":624295,"n":1000,"firstMs":18.778,"totalMs":321.448,"avgUs":321.4,"conns":1,"rep":1,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"grpc","pid":624335,"n":1000,"firstMs":22.22,"totalMs":561.517,"avgUs":561.5,"conns":1,"rep":1,"serverPid":"621507"}
+{"caller":"node","server":"ruby","mode":"grpcweb","pid":624363,"n":1000,"firstMs":17.729,"totalMs":1293.514,"avgUs":1293.5,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"grpcws","pid":624397,"n":1000,"firstMs":48.398,"totalMs":1684.02,"avgUs":1684,"conns":0,"rep":1,"serverPid":"621544"}
+{"caller":"netcore","server":"ruby","mode":"gc-ws","pid":624439,"n":1000,"firstMs":195.508,"totalMs":150.835,"avgUs":150.8,"conns":1,"rep":1,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"gc-h2","pid":624477,"n":1000,"firstMs":179.295,"totalMs":262.004,"avgUs":262,"conns":1,"rep":1,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"grpc","pid":624518,"n":1000,"firstMs":93.222,"totalMs":357.628,"avgUs":357.6,"conns":1,"rep":1,"serverPid":"621507"}
+{"caller":"netcore","server":"ruby","mode":"grpcweb","pid":624549,"n":1000,"firstMs":78.54,"totalMs":523.396,"avgUs":523.4,"conns":1,"rep":1,"serverPid":"621539"}
+{"caller": "python", "server": "ruby", "mode":"gc-ws", "pid": 624582, "n": 1000, "firstMs": 21.203, "totalMs": 213.206, "avgUs": 213.2, "conns": 1,"rep":1,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"gc-h2", "pid": 624609, "n": 1000, "firstMs": 21.061, "totalMs": 429.302, "avgUs": 429.3, "conns": 1,"rep":1,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"grpc", "pid": 624631, "n": 1000, "firstMs": 2.569, "totalMs": 273.805, "avgUs": 273.8, "conns": 1,"rep":1,"serverPid":"621507"}
+{"caller": "python", "server": "ruby", "mode":"grpcweb", "pid": 624657, "n": 1000, "firstMs": 4.508, "totalMs": 721.403, "avgUs": 721.4, "conns": 1,"rep":1,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"gc-ws","pid":624685,"n":1000,"firstMs":21.508,"totalMs":126.33,"avgUs":126.3,"conns":1,"rep":2,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"gc-h2","pid":624727,"n":1000,"firstMs":17.339,"totalMs":255.608,"avgUs":255.6,"conns":1,"rep":2,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"grpc","pid":624756,"n":1000,"firstMs":24.127,"totalMs":275.874,"avgUs":275.9,"conns":1,"rep":2,"serverPid":"621498"}
+{"caller":"node","server":"java","mode":"grpcweb","pid":624782,"n":1000,"firstMs":18.203,"totalMs":822.801,"avgUs":822.8,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"grpcws","pid":624816,"n":1000,"firstMs":47.084,"totalMs":1411.916,"avgUs":1411.9,"conns":0,"rep":2,"serverPid":"621538"}
+{"caller":"netcore","server":"java","mode":"gc-ws","pid":624849,"n":1000,"firstMs":220.273,"totalMs":134.071,"avgUs":134.1,"conns":1,"rep":2,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"gc-h2","pid":624882,"n":1000,"firstMs":183.798,"totalMs":231.812,"avgUs":231.8,"conns":1,"rep":2,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"grpc","pid":624921,"n":1000,"firstMs":100.218,"totalMs":228.311,"avgUs":228.3,"conns":1,"rep":2,"serverPid":"621498"}
+{"caller":"netcore","server":"java","mode":"grpcweb","pid":624961,"n":1000,"firstMs":88.39,"totalMs":317.791,"avgUs":317.8,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller": "python", "server": "java", "mode":"gc-ws", "pid": 624996, "n": 1000, "firstMs": 24.398, "totalMs": 210.247, "avgUs": 210.2, "conns": 1,"rep":2,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"gc-h2", "pid": 625016, "n": 1000, "firstMs": 21.3, "totalMs": 511.074, "avgUs": 511.1, "conns": 1,"rep":2,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"grpc", "pid": 625035, "n": 1000, "firstMs": 5.653, "totalMs": 200.283, "avgUs": 200.3, "conns": 1,"rep":2,"serverPid":"621498"}
+{"caller": "python", "server": "java", "mode":"grpcweb", "pid": 625069, "n": 1000, "firstMs": 4.669, "totalMs": 496.327, "avgUs": 496.3, "conns": 1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"gc-ws","pid":625102,"n":1000,"firstMs":22.524,"totalMs":143.201,"avgUs":143.2,"conns":1,"rep":2,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"gc-h2","pid":625132,"n":1000,"firstMs":27.356,"totalMs":419.524,"avgUs":419.5,"conns":1,"rep":2,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"grpc","pid":625162,"n":1000,"firstMs":22.95,"totalMs":333.232,"avgUs":333.2,"conns":1,"rep":2,"serverPid":"621500"}
+{"caller":"node","server":"netcore","mode":"grpcweb","pid":625206,"n":1000,"firstMs":17.858,"totalMs":1028.541,"avgUs":1028.5,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"grpcws","pid":625234,"n":1000,"firstMs":50.45,"totalMs":1486.146,"avgUs":1486.1,"conns":0,"rep":2,"serverPid":"621540"}
+{"caller":"netcore","server":"netcore","mode":"gc-ws","pid":625270,"n":1000,"firstMs":192.475,"totalMs":114.973,"avgUs":115,"conns":1,"rep":2,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"gc-h2","pid":625305,"n":1000,"firstMs":185.715,"totalMs":234.904,"avgUs":234.9,"conns":1,"rep":2,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"grpc","pid":625339,"n":1000,"firstMs":95.15,"totalMs":248.414,"avgUs":248.4,"conns":1,"rep":2,"serverPid":"621500"}
+{"caller":"netcore","server":"netcore","mode":"grpcweb","pid":625371,"n":1000,"firstMs":82.35,"totalMs":323.581,"avgUs":323.6,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller": "python", "server": "netcore", "mode":"gc-ws", "pid": 625411, "n": 1000, "firstMs": 24.175, "totalMs": 166.586, "avgUs": 166.6, "conns": 1,"rep":2,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"gc-h2", "pid": 625438, "n": 1000, "firstMs": 35.292, "totalMs": 361.853, "avgUs": 361.9, "conns": 1,"rep":2,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"grpc", "pid": 625460, "n": 1000, "firstMs": 2.344, "totalMs": 168.705, "avgUs": 168.7, "conns": 1,"rep":2,"serverPid":"621500"}
+{"caller": "python", "server": "netcore", "mode":"grpcweb", "pid": 625486, "n": 1000, "firstMs": 3.255, "totalMs": 474.115, "avgUs": 474.1, "conns": 1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"gc-ws","pid":625505,"n":1000,"firstMs":21.35,"totalMs":326.728,"avgUs":326.7,"conns":1,"rep":2,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"gc-h2","pid":625543,"n":1000,"firstMs":17.3,"totalMs":501.317,"avgUs":501.3,"conns":1,"rep":2,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"grpc","pid":625575,"n":1000,"firstMs":31.677,"totalMs":431.786,"avgUs":431.8,"conns":1,"rep":2,"serverPid":"621501"}
+{"caller":"node","server":"python","mode":"grpcweb","pid":625600,"n":1000,"firstMs":13.899,"totalMs":1080.163,"avgUs":1080.2,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"grpcws","pid":625642,"n":1000,"firstMs":43.622,"totalMs":1676.764,"avgUs":1676.8,"conns":0,"rep":2,"serverPid":"621541"}
+{"caller":"netcore","server":"python","mode":"gc-ws","pid":625682,"n":1000,"firstMs":215.827,"totalMs":283.548,"avgUs":283.5,"conns":1,"rep":2,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"gc-h2","pid":625713,"n":1000,"firstMs":215.096,"totalMs":507.508,"avgUs":507.5,"conns":1,"rep":2,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"grpc","pid":625753,"n":1000,"firstMs":99.112,"totalMs":426.434,"avgUs":426.4,"conns":1,"rep":2,"serverPid":"621501"}
+{"caller":"netcore","server":"python","mode":"grpcweb","pid":625788,"n":1000,"firstMs":93.26,"totalMs":628.706,"avgUs":628.7,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller": "python", "server": "python", "mode":"gc-ws", "pid": 625831, "n": 1000, "firstMs": 31.16, "totalMs": 336.694, "avgUs": 336.7, "conns": 1,"rep":2,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"gc-h2", "pid": 625855, "n": 1000, "firstMs": 21.892, "totalMs": 603.924, "avgUs": 603.9, "conns": 1,"rep":2,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"grpc", "pid": 625874, "n": 1000, "firstMs": 5.791, "totalMs": 276.122, "avgUs": 276.1, "conns": 1,"rep":2,"serverPid":"621501"}
+{"caller": "python", "server": "python", "mode":"grpcweb", "pid": 625908, "n": 1000, "firstMs": 5.076, "totalMs": 742.454, "avgUs": 742.5, "conns": 1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"gc-ws","pid":625930,"n":1000,"firstMs":24.6,"totalMs":215.712,"avgUs":215.7,"conns":1,"rep":2,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"gc-h2","pid":625960,"n":1000,"firstMs":18.874,"totalMs":525.231,"avgUs":525.2,"conns":1,"rep":2,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"grpc","pid":625995,"n":1000,"firstMs":23.855,"totalMs":309.926,"avgUs":309.9,"conns":1,"rep":2,"serverPid":"621504"}
+{"caller":"node","server":"node","mode":"grpcweb","pid":626031,"n":1000,"firstMs":22.327,"totalMs":898.221,"avgUs":898.2,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"grpcws","pid":626063,"n":1000,"firstMs":48.185,"totalMs":1460.884,"avgUs":1460.9,"conns":0,"rep":2,"serverPid":"621542"}
+{"caller":"netcore","server":"node","mode":"gc-ws","pid":626093,"n":1000,"firstMs":210.998,"totalMs":195.654,"avgUs":195.7,"conns":1,"rep":2,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"gc-h2","pid":626129,"n":1000,"firstMs":187.107,"totalMs":308.054,"avgUs":308.1,"conns":1,"rep":2,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"grpc","pid":626163,"n":1000,"firstMs":85.06,"totalMs":222.878,"avgUs":222.9,"conns":1,"rep":2,"serverPid":"621504"}
+{"caller":"netcore","server":"node","mode":"grpcweb","pid":626202,"n":1000,"firstMs":80.336,"totalMs":306.264,"avgUs":306.3,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller": "python", "server": "node", "mode":"gc-ws", "pid": 626240, "n": 1000, "firstMs": 19.423, "totalMs": 247.328, "avgUs": 247.3, "conns": 1,"rep":2,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"gc-h2", "pid": 626263, "n": 1000, "firstMs": 24.358, "totalMs": 532.386, "avgUs": 532.4, "conns": 1,"rep":2,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"grpc", "pid": 626283, "n": 1000, "firstMs": 2.752, "totalMs": 186.256, "avgUs": 186.3, "conns": 1,"rep":2,"serverPid":"621504"}
+{"caller": "python", "server": "node", "mode":"grpcweb", "pid": 626309, "n": 1000, "firstMs": 3.264, "totalMs": 453.469, "avgUs": 453.5, "conns": 1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"gc-ws","pid":626336,"n":1000,"firstMs":22.053,"totalMs":137.966,"avgUs":138,"conns":1,"rep":2,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"gc-h2","pid":626378,"n":1000,"firstMs":16.756,"totalMs":264.239,"avgUs":264.2,"conns":1,"rep":2,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"grpc","pid":626407,"n":1000,"firstMs":21.728,"totalMs":452.197,"avgUs":452.2,"conns":1,"rep":2,"serverPid":"621505"}
+{"caller":"node","server":"php","mode":"grpcweb","pid":626432,"n":1000,"firstMs":15.758,"totalMs":988.248,"avgUs":988.2,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"grpcws","pid":626475,"n":1000,"firstMs":44.303,"totalMs":1467.273,"avgUs":1467.3,"conns":0,"rep":2,"serverPid":"621543"}
+{"caller":"netcore","server":"php","mode":"gc-ws","pid":626512,"n":1000,"firstMs":200.581,"totalMs":162.484,"avgUs":162.5,"conns":1,"rep":2,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"gc-h2","pid":626542,"n":1000,"firstMs":231.929,"totalMs":279.61,"avgUs":279.6,"conns":1,"rep":2,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"grpc","pid":626573,"n":1000,"firstMs":89.415,"totalMs":360.028,"avgUs":360,"conns":1,"rep":2,"serverPid":"621505"}
+{"caller":"netcore","server":"php","mode":"grpcweb","pid":626614,"n":1000,"firstMs":83.99,"totalMs":506.135,"avgUs":506.1,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller": "python", "server": "php", "mode":"gc-ws", "pid": 626654, "n": 1000, "firstMs": 19.898, "totalMs": 183.125, "avgUs": 183.1, "conns": 1,"rep":2,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"gc-h2", "pid": 626674, "n": 1000, "firstMs": 21.557, "totalMs": 526.082, "avgUs": 526.1, "conns": 1,"rep":2,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"grpc", "pid": 626702, "n": 1000, "firstMs": 2.438, "totalMs": 282.678, "avgUs": 282.7, "conns": 1,"rep":2,"serverPid":"621505"}
+{"caller": "python", "server": "php", "mode":"grpcweb", "pid": 626728, "n": 1000, "firstMs": 3.602, "totalMs": 683.009, "avgUs": 683.0, "conns": 1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"gc-ws","pid":626749,"n":1000,"firstMs":21.394,"totalMs":152.339,"avgUs":152.3,"conns":1,"rep":2,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"gc-h2","pid":626786,"n":1000,"firstMs":16.887,"totalMs":303.218,"avgUs":303.2,"conns":1,"rep":2,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"grpc","pid":626823,"n":1000,"firstMs":24.512,"totalMs":526.967,"avgUs":527,"conns":1,"rep":2,"serverPid":"621507"}
+{"caller":"node","server":"ruby","mode":"grpcweb","pid":626848,"n":1000,"firstMs":18.793,"totalMs":1171.27,"avgUs":1171.3,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"grpcws","pid":627034,"n":1000,"firstMs":48.329,"totalMs":1776.01,"avgUs":1776,"conns":0,"rep":2,"serverPid":"621544"}
+{"caller":"netcore","server":"ruby","mode":"gc-ws","pid":627074,"n":1000,"firstMs":230.755,"totalMs":201.089,"avgUs":201.1,"conns":1,"rep":2,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"gc-h2","pid":627105,"n":1000,"firstMs":283.066,"totalMs":290.58,"avgUs":290.6,"conns":1,"rep":2,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"grpc","pid":627143,"n":1000,"firstMs":87.157,"totalMs":385.189,"avgUs":385.2,"conns":1,"rep":2,"serverPid":"621507"}
+{"caller":"netcore","server":"ruby","mode":"grpcweb","pid":627177,"n":1000,"firstMs":80.464,"totalMs":499.824,"avgUs":499.8,"conns":1,"rep":2,"serverPid":"621539"}
+{"caller": "python", "server": "ruby", "mode":"gc-ws", "pid": 627217, "n": 1000, "firstMs": 21.509, "totalMs": 209.813, "avgUs": 209.8, "conns": 1,"rep":2,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"gc-h2", "pid": 627244, "n": 1000, "firstMs": 24.83, "totalMs": 486.697, "avgUs": 486.7, "conns": 1,"rep":2,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"grpc", "pid": 627266, "n": 1000, "firstMs": 5.346, "totalMs": 308.063, "avgUs": 308.1, "conns": 1,"rep":2,"serverPid":"621507"}
+{"caller": "python", "server": "ruby", "mode":"grpcweb", "pid": 627293, "n": 1000, "firstMs": 5.571, "totalMs": 820.129, "avgUs": 820.1, "conns": 1,"rep":2,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"gc-ws","pid":627326,"n":1000,"firstMs":22.613,"totalMs":138.744,"avgUs":138.7,"conns":1,"rep":3,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"gc-h2","pid":627356,"n":1000,"firstMs":18.533,"totalMs":273.89,"avgUs":273.9,"conns":1,"rep":3,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"grpc","pid":627385,"n":1000,"firstMs":22.464,"totalMs":311.413,"avgUs":311.4,"conns":1,"rep":3,"serverPid":"621498"}
+{"caller":"node","server":"java","mode":"grpcweb","pid":627410,"n":1000,"firstMs":16.03,"totalMs":778.648,"avgUs":778.6,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"grpcws","pid":627452,"n":1000,"firstMs":42.468,"totalMs":1314.044,"avgUs":1314,"conns":0,"rep":3,"serverPid":"621538"}
+{"caller":"netcore","server":"java","mode":"gc-ws","pid":627488,"n":1000,"firstMs":185.514,"totalMs":117.938,"avgUs":117.9,"conns":1,"rep":3,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"gc-h2","pid":627519,"n":1000,"firstMs":188.019,"totalMs":251.006,"avgUs":251,"conns":1,"rep":3,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"grpc","pid":627550,"n":1000,"firstMs":92.138,"totalMs":205.771,"avgUs":205.8,"conns":1,"rep":3,"serverPid":"621498"}
+{"caller":"netcore","server":"java","mode":"grpcweb","pid":627587,"n":1000,"firstMs":73.383,"totalMs":340.32,"avgUs":340.3,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller": "python", "server": "java", "mode":"gc-ws", "pid": 627622, "n": 1000, "firstMs": 20.161, "totalMs": 182.637, "avgUs": 182.6, "conns": 1,"rep":3,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"gc-h2", "pid": 627642, "n": 1000, "firstMs": 21.08, "totalMs": 455.659, "avgUs": 455.7, "conns": 1,"rep":3,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"grpc", "pid": 627669, "n": 1000, "firstMs": 3.125, "totalMs": 165.9, "avgUs": 165.9, "conns": 1,"rep":3,"serverPid":"621498"}
+{"caller": "python", "server": "java", "mode":"grpcweb", "pid": 627695, "n": 1000, "firstMs": 3.442, "totalMs": 431.387, "avgUs": 431.4, "conns": 1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"gc-ws","pid":627724,"n":1000,"firstMs":19.941,"totalMs":112.295,"avgUs":112.3,"conns":1,"rep":3,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"gc-h2","pid":627754,"n":1000,"firstMs":16.682,"totalMs":254.522,"avgUs":254.5,"conns":1,"rep":3,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"grpc","pid":627783,"n":1000,"firstMs":21.406,"totalMs":300.445,"avgUs":300.4,"conns":1,"rep":3,"serverPid":"621500"}
+{"caller":"node","server":"netcore","mode":"grpcweb","pid":627812,"n":1000,"firstMs":13.614,"totalMs":780.476,"avgUs":780.5,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"grpcws","pid":627856,"n":1000,"firstMs":43.463,"totalMs":1310.624,"avgUs":1310.6,"conns":0,"rep":3,"serverPid":"621540"}
+{"caller":"netcore","server":"netcore","mode":"gc-ws","pid":627901,"n":1000,"firstMs":177.896,"totalMs":113.996,"avgUs":114,"conns":1,"rep":3,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"gc-h2","pid":627931,"n":1000,"firstMs":187.016,"totalMs":213.706,"avgUs":213.7,"conns":1,"rep":3,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"grpc","pid":627963,"n":1000,"firstMs":77.262,"totalMs":174.431,"avgUs":174.4,"conns":1,"rep":3,"serverPid":"621500"}
+{"caller":"netcore","server":"netcore","mode":"grpcweb","pid":627994,"n":1000,"firstMs":81.246,"totalMs":304.004,"avgUs":304,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller": "python", "server": "netcore", "mode":"gc-ws", "pid": 628035, "n": 1000, "firstMs": 18.997, "totalMs": 146.274, "avgUs": 146.3, "conns": 1,"rep":3,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"gc-h2", "pid": 628055, "n": 1000, "firstMs": 18.381, "totalMs": 585.376, "avgUs": 585.4, "conns": 1,"rep":3,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"grpc", "pid": 628075, "n": 1000, "firstMs": 2.373, "totalMs": 200.686, "avgUs": 200.7, "conns": 1,"rep":3,"serverPid":"621500"}
+{"caller": "python", "server": "netcore", "mode":"grpcweb", "pid": 628101, "n": 1000, "firstMs": 3.312, "totalMs": 460.961, "avgUs": 461.0, "conns": 1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"gc-ws","pid":628129,"n":1000,"firstMs":24.017,"totalMs":368.614,"avgUs":368.6,"conns":1,"rep":3,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"gc-h2","pid":628167,"n":1000,"firstMs":17.909,"totalMs":496.649,"avgUs":496.6,"conns":1,"rep":3,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"grpc","pid":628196,"n":1000,"firstMs":24.855,"totalMs":528.298,"avgUs":528.3,"conns":1,"rep":3,"serverPid":"621501"}
+{"caller":"node","server":"python","mode":"grpcweb","pid":628230,"n":1000,"firstMs":15.065,"totalMs":1095.551,"avgUs":1095.6,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"grpcws","pid":628263,"n":1000,"firstMs":45.246,"totalMs":1600.325,"avgUs":1600.3,"conns":0,"rep":3,"serverPid":"621541"}
+{"caller":"netcore","server":"python","mode":"gc-ws","pid":628294,"n":1000,"firstMs":194.036,"totalMs":272.151,"avgUs":272.2,"conns":1,"rep":3,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"gc-h2","pid":628340,"n":1000,"firstMs":171.389,"totalMs":402.912,"avgUs":402.9,"conns":1,"rep":3,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"grpc","pid":628374,"n":1000,"firstMs":81.767,"totalMs":302.922,"avgUs":302.9,"conns":1,"rep":3,"serverPid":"621501"}
+{"caller":"netcore","server":"python","mode":"grpcweb","pid":628406,"n":1000,"firstMs":72.356,"totalMs":489.654,"avgUs":489.7,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller": "python", "server": "python", "mode":"gc-ws", "pid": 628447, "n": 1000, "firstMs": 19.331, "totalMs": 280.44, "avgUs": 280.4, "conns": 1,"rep":3,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"gc-h2", "pid": 628467, "n": 1000, "firstMs": 21.874, "totalMs": 639.993, "avgUs": 640.0, "conns": 1,"rep":3,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"grpc", "pid": 628493, "n": 1000, "firstMs": 2.425, "totalMs": 299.524, "avgUs": 299.5, "conns": 1,"rep":3,"serverPid":"621501"}
+{"caller": "python", "server": "python", "mode":"grpcweb", "pid": 628522, "n": 1000, "firstMs": 4.208, "totalMs": 703.441, "avgUs": 703.4, "conns": 1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"gc-ws","pid":628549,"n":1000,"firstMs":24.641,"totalMs":177.185,"avgUs":177.2,"conns":1,"rep":3,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"gc-h2","pid":628579,"n":1000,"firstMs":20.106,"totalMs":326.776,"avgUs":326.8,"conns":1,"rep":3,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"grpc","pid":628615,"n":1000,"firstMs":19.887,"totalMs":269.867,"avgUs":269.9,"conns":1,"rep":3,"serverPid":"621504"}
+{"caller":"node","server":"node","mode":"grpcweb","pid":628643,"n":1000,"firstMs":17.193,"totalMs":800.539,"avgUs":800.5,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"grpcws","pid":628669,"n":1000,"firstMs":46.83,"totalMs":1447.65,"avgUs":1447.6,"conns":0,"rep":3,"serverPid":"621542"}
+{"caller":"netcore","server":"node","mode":"gc-ws","pid":628707,"n":1000,"firstMs":195.679,"totalMs":192.15,"avgUs":192.1,"conns":1,"rep":3,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"gc-h2","pid":628742,"n":1000,"firstMs":185.296,"totalMs":307.726,"avgUs":307.7,"conns":1,"rep":3,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"grpc","pid":628784,"n":1000,"firstMs":90.818,"totalMs":254.728,"avgUs":254.7,"conns":1,"rep":3,"serverPid":"621504"}
+{"caller":"netcore","server":"node","mode":"grpcweb","pid":628815,"n":1000,"firstMs":89.638,"totalMs":316.814,"avgUs":316.8,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller": "python", "server": "node", "mode":"gc-ws", "pid": 628848, "n": 1000, "firstMs": 21.0, "totalMs": 212.711, "avgUs": 212.7, "conns": 1,"rep":3,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"gc-h2", "pid": 628875, "n": 1000, "firstMs": 22.558, "totalMs": 535.096, "avgUs": 535.1, "conns": 1,"rep":3,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"grpc", "pid": 628897, "n": 1000, "firstMs": 4.927, "totalMs": 182.143, "avgUs": 182.1, "conns": 1,"rep":3,"serverPid":"621504"}
+{"caller": "python", "server": "node", "mode":"grpcweb", "pid": 628923, "n": 1000, "firstMs": 3.278, "totalMs": 428.425, "avgUs": 428.4, "conns": 1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"gc-ws","pid":628943,"n":1000,"firstMs":20.59,"totalMs":136.636,"avgUs":136.6,"conns":1,"rep":3,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"gc-h2","pid":628979,"n":1000,"firstMs":17.309,"totalMs":277.529,"avgUs":277.5,"conns":1,"rep":3,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"grpc","pid":629011,"n":1000,"firstMs":19.805,"totalMs":390.809,"avgUs":390.8,"conns":1,"rep":3,"serverPid":"621505"}
+{"caller":"node","server":"php","mode":"grpcweb","pid":629044,"n":1000,"firstMs":15.952,"totalMs":935.199,"avgUs":935.2,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"grpcws","pid":629078,"n":1000,"firstMs":43.381,"totalMs":1441.79,"avgUs":1441.8,"conns":0,"rep":3,"serverPid":"621543"}
+{"caller":"netcore","server":"php","mode":"gc-ws","pid":629123,"n":1000,"firstMs":225.371,"totalMs":142.362,"avgUs":142.4,"conns":1,"rep":3,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"gc-h2","pid":629156,"n":1000,"firstMs":174.713,"totalMs":256.304,"avgUs":256.3,"conns":1,"rep":3,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"grpc","pid":629187,"n":1000,"firstMs":98.239,"totalMs":346.881,"avgUs":346.9,"conns":1,"rep":3,"serverPid":"621505"}
+{"caller":"netcore","server":"php","mode":"grpcweb","pid":629232,"n":1000,"firstMs":78.786,"totalMs":445.99,"avgUs":446,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller": "python", "server": "php", "mode":"gc-ws", "pid": 629268, "n": 1000, "firstMs": 19.22, "totalMs": 182.155, "avgUs": 182.2, "conns": 1,"rep":3,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"gc-h2", "pid": 629288, "n": 1000, "firstMs": 19.325, "totalMs": 478.327, "avgUs": 478.3, "conns": 1,"rep":3,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"grpc", "pid": 629307, "n": 1000, "firstMs": 2.329, "totalMs": 272.651, "avgUs": 272.7, "conns": 1,"rep":3,"serverPid":"621505"}
+{"caller": "python", "server": "php", "mode":"grpcweb", "pid": 629342, "n": 1000, "firstMs": 3.717, "totalMs": 762.423, "avgUs": 762.4, "conns": 1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"gc-ws","pid":629361,"n":1000,"firstMs":33.52,"totalMs":223.227,"avgUs":223.2,"conns":1,"rep":3,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"gc-h2","pid":629391,"n":1000,"firstMs":24.649,"totalMs":302.972,"avgUs":303,"conns":1,"rep":3,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"grpc","pid":629430,"n":1000,"firstMs":23.191,"totalMs":558.552,"avgUs":558.6,"conns":1,"rep":3,"serverPid":"621507"}
+{"caller":"node","server":"ruby","mode":"grpcweb","pid":629463,"n":1000,"firstMs":13.903,"totalMs":1118.039,"avgUs":1118,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"grpcws","pid":629497,"n":1000,"firstMs":42.72,"totalMs":1570.937,"avgUs":1570.9,"conns":0,"rep":3,"serverPid":"621544"}
+{"caller":"netcore","server":"ruby","mode":"gc-ws","pid":629535,"n":1000,"firstMs":238.515,"totalMs":165.743,"avgUs":165.7,"conns":1,"rep":3,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"gc-h2","pid":629565,"n":1000,"firstMs":178.075,"totalMs":310.467,"avgUs":310.5,"conns":1,"rep":3,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"grpc","pid":629597,"n":1000,"firstMs":94.755,"totalMs":359.976,"avgUs":360,"conns":1,"rep":3,"serverPid":"621507"}
+{"caller":"netcore","server":"ruby","mode":"grpcweb","pid":629786,"n":1000,"firstMs":77.888,"totalMs":470.088,"avgUs":470.1,"conns":1,"rep":3,"serverPid":"621539"}
+{"caller": "python", "server": "ruby", "mode":"gc-ws", "pid": 629821, "n": 1000, "firstMs": 19.12, "totalMs": 209.92, "avgUs": 209.9, "conns": 1,"rep":3,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"gc-h2", "pid": 629843, "n": 1000, "firstMs": 30.099, "totalMs": 439.439, "avgUs": 439.4, "conns": 1,"rep":3,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"grpc", "pid": 629868, "n": 1000, "firstMs": 5.657, "totalMs": 306.746, "avgUs": 306.7, "conns": 1,"rep":3,"serverPid":"621507"}
+{"caller": "python", "server": "ruby", "mode":"grpcweb", "pid": 629897, "n": 1000, "firstMs": 3.826, "totalMs": 706.347, "avgUs": 706.3, "conns": 1,"rep":3,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"gc-ws","pid":629919,"n":1000,"firstMs":23.779,"totalMs":129.643,"avgUs":129.6,"conns":1,"rep":4,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"gc-h2","pid":629949,"n":1000,"firstMs":17.024,"totalMs":235.725,"avgUs":235.7,"conns":1,"rep":4,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"grpc","pid":629984,"n":1000,"firstMs":23.527,"totalMs":324.978,"avgUs":325,"conns":1,"rep":4,"serverPid":"621498"}
+{"caller":"node","server":"java","mode":"grpcweb","pid":630014,"n":1000,"firstMs":23.514,"totalMs":808.556,"avgUs":808.6,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"grpcws","pid":630047,"n":1000,"firstMs":43.708,"totalMs":1413.476,"avgUs":1413.5,"conns":0,"rep":4,"serverPid":"621538"}
+{"caller":"netcore","server":"java","mode":"gc-ws","pid":630085,"n":1000,"firstMs":273.836,"totalMs":128.473,"avgUs":128.5,"conns":1,"rep":4,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"gc-h2","pid":630122,"n":1000,"firstMs":190.095,"totalMs":259.508,"avgUs":259.5,"conns":1,"rep":4,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"grpc","pid":630156,"n":1000,"firstMs":99.54,"totalMs":209.316,"avgUs":209.3,"conns":1,"rep":4,"serverPid":"621498"}
+{"caller":"netcore","server":"java","mode":"grpcweb","pid":630188,"n":1000,"firstMs":86.971,"totalMs":293.912,"avgUs":293.9,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller": "python", "server": "java", "mode":"gc-ws", "pid": 630221, "n": 1000, "firstMs": 17.873, "totalMs": 166.434, "avgUs": 166.4, "conns": 1,"rep":4,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"gc-h2", "pid": 630258, "n": 1000, "firstMs": 21.249, "totalMs": 511.645, "avgUs": 511.6, "conns": 1,"rep":4,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"grpc", "pid": 630277, "n": 1000, "firstMs": 3.636, "totalMs": 161.921, "avgUs": 161.9, "conns": 1,"rep":4,"serverPid":"621498"}
+{"caller": "python", "server": "java", "mode":"grpcweb", "pid": 630303, "n": 1000, "firstMs": 3.434, "totalMs": 480.166, "avgUs": 480.2, "conns": 1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"gc-ws","pid":630328,"n":1000,"firstMs":22.493,"totalMs":116.013,"avgUs":116,"conns":1,"rep":4,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"gc-h2","pid":630361,"n":1000,"firstMs":25.804,"totalMs":275.548,"avgUs":275.5,"conns":1,"rep":4,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"grpc","pid":630390,"n":1000,"firstMs":20.434,"totalMs":340.911,"avgUs":340.9,"conns":1,"rep":4,"serverPid":"621500"}
+{"caller":"node","server":"netcore","mode":"grpcweb","pid":630418,"n":1000,"firstMs":13.392,"totalMs":826.718,"avgUs":826.7,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"grpcws","pid":630453,"n":1000,"firstMs":54.574,"totalMs":1315.703,"avgUs":1315.7,"conns":0,"rep":4,"serverPid":"621540"}
+{"caller":"netcore","server":"netcore","mode":"gc-ws","pid":630495,"n":1000,"firstMs":189.911,"totalMs":126.227,"avgUs":126.2,"conns":1,"rep":4,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"gc-h2","pid":630528,"n":1000,"firstMs":172.377,"totalMs":213.308,"avgUs":213.3,"conns":1,"rep":4,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"grpc","pid":630559,"n":1000,"firstMs":80.15,"totalMs":188.624,"avgUs":188.6,"conns":1,"rep":4,"serverPid":"621500"}
+{"caller":"netcore","server":"netcore","mode":"grpcweb","pid":630592,"n":1000,"firstMs":83.294,"totalMs":346.865,"avgUs":346.9,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller": "python", "server": "netcore", "mode":"gc-ws", "pid": 630640, "n": 1000, "firstMs": 24.928, "totalMs": 164.377, "avgUs": 164.4, "conns": 1,"rep":4,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"gc-h2", "pid": 630663, "n": 1000, "firstMs": 19.633, "totalMs": 407.775, "avgUs": 407.8, "conns": 1,"rep":4,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"grpc", "pid": 630682, "n": 1000, "firstMs": 2.145, "totalMs": 156.403, "avgUs": 156.4, "conns": 1,"rep":4,"serverPid":"621500"}
+{"caller": "python", "server": "netcore", "mode":"grpcweb", "pid": 630708, "n": 1000, "firstMs": 2.954, "totalMs": 529.03, "avgUs": 529.0, "conns": 1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"gc-ws","pid":630742,"n":1000,"firstMs":21.101,"totalMs":261.342,"avgUs":261.3,"conns":1,"rep":4,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"gc-h2","pid":630776,"n":1000,"firstMs":25.17,"totalMs":640.352,"avgUs":640.4,"conns":1,"rep":4,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"grpc","pid":630805,"n":1000,"firstMs":30.049,"totalMs":545.583,"avgUs":545.6,"conns":1,"rep":4,"serverPid":"621501"}
+{"caller":"node","server":"python","mode":"grpcweb","pid":630839,"n":1000,"firstMs":24.597,"totalMs":1074.073,"avgUs":1074.1,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"grpcws","pid":630864,"n":1000,"firstMs":48.94,"totalMs":1610.733,"avgUs":1610.7,"conns":0,"rep":4,"serverPid":"621541"}
+{"caller":"netcore","server":"python","mode":"gc-ws","pid":630909,"n":1000,"firstMs":198.174,"totalMs":255.643,"avgUs":255.6,"conns":1,"rep":4,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"gc-h2","pid":630948,"n":1000,"firstMs":207.429,"totalMs":368.421,"avgUs":368.4,"conns":1,"rep":4,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"grpc","pid":630979,"n":1000,"firstMs":85.287,"totalMs":338.164,"avgUs":338.2,"conns":1,"rep":4,"serverPid":"621501"}
+{"caller":"netcore","server":"python","mode":"grpcweb","pid":631013,"n":1000,"firstMs":76.975,"totalMs":471.505,"avgUs":471.5,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller": "python", "server": "python", "mode":"gc-ws", "pid": 631054, "n": 1000, "firstMs": 22.264, "totalMs": 323.512, "avgUs": 323.5, "conns": 1,"rep":4,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"gc-h2", "pid": 631074, "n": 1000, "firstMs": 22.755, "totalMs": 670.727, "avgUs": 670.7, "conns": 1,"rep":4,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"grpc", "pid": 631097, "n": 1000, "firstMs": 3.286, "totalMs": 283.271, "avgUs": 283.3, "conns": 1,"rep":4,"serverPid":"621501"}
+{"caller": "python", "server": "python", "mode":"grpcweb", "pid": 631137, "n": 1000, "firstMs": 5.232, "totalMs": 708.712, "avgUs": 708.7, "conns": 1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"gc-ws","pid":631158,"n":1000,"firstMs":22.733,"totalMs":185.126,"avgUs":185.1,"conns":1,"rep":4,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"gc-h2","pid":631188,"n":1000,"firstMs":26.483,"totalMs":557.112,"avgUs":557.1,"conns":1,"rep":4,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"grpc","pid":631226,"n":1000,"firstMs":26.266,"totalMs":348.848,"avgUs":348.8,"conns":1,"rep":4,"serverPid":"621504"}
+{"caller":"node","server":"node","mode":"grpcweb","pid":631251,"n":1000,"firstMs":16.915,"totalMs":772.786,"avgUs":772.8,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"grpcws","pid":631282,"n":1000,"firstMs":48.734,"totalMs":1560.677,"avgUs":1560.7,"conns":0,"rep":4,"serverPid":"621542"}
+{"caller":"netcore","server":"node","mode":"gc-ws","pid":631328,"n":1000,"firstMs":223.105,"totalMs":159.185,"avgUs":159.2,"conns":1,"rep":4,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"gc-h2","pid":631360,"n":1000,"firstMs":180.575,"totalMs":311.884,"avgUs":311.9,"conns":1,"rep":4,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"grpc","pid":631392,"n":1000,"firstMs":80.295,"totalMs":260.336,"avgUs":260.3,"conns":1,"rep":4,"serverPid":"621504"}
+{"caller":"netcore","server":"node","mode":"grpcweb","pid":631424,"n":1000,"firstMs":86.225,"totalMs":302.068,"avgUs":302.1,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller": "python", "server": "node", "mode":"gc-ws", "pid": 631467, "n": 1000, "firstMs": 20.73, "totalMs": 311.162, "avgUs": 311.2, "conns": 1,"rep":4,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"gc-h2", "pid": 631487, "n": 1000, "firstMs": 20.748, "totalMs": 579.332, "avgUs": 579.3, "conns": 1,"rep":4,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"grpc", "pid": 631506, "n": 1000, "firstMs": 2.58, "totalMs": 178.665, "avgUs": 178.7, "conns": 1,"rep":4,"serverPid":"621504"}
+{"caller": "python", "server": "node", "mode":"grpcweb", "pid": 631546, "n": 1000, "firstMs": 4.516, "totalMs": 457.315, "avgUs": 457.3, "conns": 1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"gc-ws","pid":631569,"n":1000,"firstMs":22.842,"totalMs":163.799,"avgUs":163.8,"conns":1,"rep":4,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"gc-h2","pid":631599,"n":1000,"firstMs":19.02,"totalMs":322.982,"avgUs":323,"conns":1,"rep":4,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"grpc","pid":631628,"n":1000,"firstMs":31.815,"totalMs":535.726,"avgUs":535.7,"conns":1,"rep":4,"serverPid":"621505"}
+{"caller":"node","server":"php","mode":"grpcweb","pid":631662,"n":1000,"firstMs":17.087,"totalMs":1081.956,"avgUs":1082,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"grpcws","pid":631687,"n":1000,"firstMs":64.417,"totalMs":1767.591,"avgUs":1767.6,"conns":0,"rep":4,"serverPid":"621543"}
+{"caller":"netcore","server":"php","mode":"gc-ws","pid":631738,"n":1000,"firstMs":196.359,"totalMs":250.596,"avgUs":250.6,"conns":1,"rep":4,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"gc-h2","pid":631771,"n":1000,"firstMs":169.017,"totalMs":314.143,"avgUs":314.1,"conns":1,"rep":4,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"grpc","pid":631803,"n":1000,"firstMs":85.278,"totalMs":392.204,"avgUs":392.2,"conns":1,"rep":4,"serverPid":"621505"}
+{"caller":"netcore","server":"php","mode":"grpcweb","pid":631850,"n":1000,"firstMs":77.792,"totalMs":458.776,"avgUs":458.8,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller": "python", "server": "php", "mode":"gc-ws", "pid": 631885, "n": 1000, "firstMs": 21.412, "totalMs": 256.86, "avgUs": 256.9, "conns": 1,"rep":4,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"gc-h2", "pid": 631905, "n": 1000, "firstMs": 20.805, "totalMs": 517.03, "avgUs": 517.0, "conns": 1,"rep":4,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"grpc", "pid": 631932, "n": 1000, "firstMs": 2.064, "totalMs": 317.856, "avgUs": 317.9, "conns": 1,"rep":4,"serverPid":"621505"}
+{"caller": "python", "server": "php", "mode":"grpcweb", "pid": 631968, "n": 1000, "firstMs": 4.468, "totalMs": 709.819, "avgUs": 709.8, "conns": 1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"gc-ws","pid":631988,"n":1000,"firstMs":25.958,"totalMs":168.115,"avgUs":168.1,"conns":1,"rep":4,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"gc-h2","pid":632018,"n":1000,"firstMs":17.666,"totalMs":294.433,"avgUs":294.4,"conns":1,"rep":4,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"grpc","pid":632053,"n":1000,"firstMs":23.275,"totalMs":608.086,"avgUs":608.1,"conns":1,"rep":4,"serverPid":"621507"}
+{"caller":"node","server":"ruby","mode":"grpcweb","pid":632081,"n":1000,"firstMs":14.068,"totalMs":1239.794,"avgUs":1239.8,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"grpcws","pid":632115,"n":1000,"firstMs":46.833,"totalMs":1765.616,"avgUs":1765.6,"conns":0,"rep":4,"serverPid":"621544"}
+{"caller":"netcore","server":"ruby","mode":"gc-ws","pid":632160,"n":1000,"firstMs":189.977,"totalMs":170.714,"avgUs":170.7,"conns":1,"rep":4,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"gc-h2","pid":632190,"n":1000,"firstMs":181.242,"totalMs":343.092,"avgUs":343.1,"conns":1,"rep":4,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"grpc","pid":632223,"n":1000,"firstMs":88.431,"totalMs":325.214,"avgUs":325.2,"conns":1,"rep":4,"serverPid":"621507"}
+{"caller":"netcore","server":"ruby","mode":"grpcweb","pid":632263,"n":1000,"firstMs":75.452,"totalMs":528.078,"avgUs":528.1,"conns":1,"rep":4,"serverPid":"621539"}
+{"caller": "python", "server": "ruby", "mode":"gc-ws", "pid": 632295, "n": 1000, "firstMs": 20.902, "totalMs": 258.625, "avgUs": 258.6, "conns": 1,"rep":4,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"gc-h2", "pid": 632382, "n": 1000, "firstMs": 21.097, "totalMs": 672.854, "avgUs": 672.9, "conns": 1,"rep":4,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"grpc", "pid": 632494, "n": 1000, "firstMs": 2.944, "totalMs": 323.01, "avgUs": 323.0, "conns": 1,"rep":4,"serverPid":"621507"}
+{"caller": "python", "server": "ruby", "mode":"grpcweb", "pid": 632522, "n": 1000, "firstMs": 4.104, "totalMs": 856.064, "avgUs": 856.1, "conns": 1,"rep":4,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"gc-ws","pid":632551,"n":1000,"firstMs":30.057,"totalMs":168.024,"avgUs":168,"conns":1,"rep":5,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"gc-h2","pid":632584,"n":1000,"firstMs":18.837,"totalMs":299.557,"avgUs":299.6,"conns":1,"rep":5,"serverPid":"619761"}
+{"caller":"node","server":"java","mode":"grpc","pid":632613,"n":1000,"firstMs":25.916,"totalMs":268.001,"avgUs":268,"conns":1,"rep":5,"serverPid":"621498"}
+{"caller":"node","server":"java","mode":"grpcweb","pid":632638,"n":1000,"firstMs":99.777,"totalMs":710.579,"avgUs":710.6,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"java","mode":"grpcws","pid":632672,"n":1000,"firstMs":43.845,"totalMs":1529.002,"avgUs":1529,"conns":0,"rep":5,"serverPid":"621538"}
+{"caller":"netcore","server":"java","mode":"gc-ws","pid":632718,"n":1000,"firstMs":277.331,"totalMs":143.051,"avgUs":143.1,"conns":1,"rep":5,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"gc-h2","pid":632749,"n":1000,"firstMs":192.585,"totalMs":255.131,"avgUs":255.1,"conns":1,"rep":5,"serverPid":"619761"}
+{"caller":"netcore","server":"java","mode":"grpc","pid":632782,"n":1000,"firstMs":86.958,"totalMs":292.373,"avgUs":292.4,"conns":1,"rep":5,"serverPid":"621498"}
+{"caller":"netcore","server":"java","mode":"grpcweb","pid":632822,"n":1000,"firstMs":84.177,"totalMs":487.35,"avgUs":487.4,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller": "python", "server": "java", "mode":"gc-ws", "pid": 632855, "n": 1000, "firstMs": 22.176, "totalMs": 193.275, "avgUs": 193.3, "conns": 1,"rep":5,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"gc-h2", "pid": 632875, "n": 1000, "firstMs": 20.888, "totalMs": 632.924, "avgUs": 632.9, "conns": 1,"rep":5,"serverPid":"619761"}
+{"caller": "python", "server": "java", "mode":"grpc", "pid": 632908, "n": 1000, "firstMs": 4.123, "totalMs": 167.439, "avgUs": 167.4, "conns": 1,"rep":5,"serverPid":"621498"}
+{"caller": "python", "server": "java", "mode":"grpcweb", "pid": 632937, "n": 1000, "firstMs": 3.467, "totalMs": 595.317, "avgUs": 595.3, "conns": 1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"gc-ws","pid":632956,"n":1000,"firstMs":24.293,"totalMs":136.402,"avgUs":136.4,"conns":1,"rep":5,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"gc-h2","pid":632987,"n":1000,"firstMs":18.67,"totalMs":294.782,"avgUs":294.8,"conns":1,"rep":5,"serverPid":"619763"}
+{"caller":"node","server":"netcore","mode":"grpc","pid":633025,"n":1000,"firstMs":22.336,"totalMs":323.964,"avgUs":324,"conns":1,"rep":5,"serverPid":"621500"}
+{"caller":"node","server":"netcore","mode":"grpcweb","pid":633053,"n":1000,"firstMs":17.577,"totalMs":941.888,"avgUs":941.9,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"netcore","mode":"grpcws","pid":633084,"n":1000,"firstMs":52.704,"totalMs":1552.621,"avgUs":1552.6,"conns":0,"rep":5,"serverPid":"621540"}
+{"caller":"netcore","server":"netcore","mode":"gc-ws","pid":633123,"n":1000,"firstMs":189.613,"totalMs":134.665,"avgUs":134.7,"conns":1,"rep":5,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"gc-h2","pid":633161,"n":1000,"firstMs":223.83,"totalMs":303.441,"avgUs":303.4,"conns":1,"rep":5,"serverPid":"619763"}
+{"caller":"netcore","server":"netcore","mode":"grpc","pid":633193,"n":1000,"firstMs":96.6,"totalMs":284.465,"avgUs":284.5,"conns":1,"rep":5,"serverPid":"621500"}
+{"caller":"netcore","server":"netcore","mode":"grpcweb","pid":633226,"n":1000,"firstMs":76.259,"totalMs":386.96,"avgUs":387,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller": "python", "server": "netcore", "mode":"gc-ws", "pid": 633276, "n": 1000, "firstMs": 21.004, "totalMs": 184.827, "avgUs": 184.8, "conns": 1,"rep":5,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"gc-h2", "pid": 633296, "n": 1000, "firstMs": 23.682, "totalMs": 524.859, "avgUs": 524.9, "conns": 1,"rep":5,"serverPid":"619763"}
+{"caller": "python", "server": "netcore", "mode":"grpc", "pid": 633315, "n": 1000, "firstMs": 2.825, "totalMs": 189.13, "avgUs": 189.1, "conns": 1,"rep":5,"serverPid":"621500"}
+{"caller": "python", "server": "netcore", "mode":"grpcweb", "pid": 633349, "n": 1000, "firstMs": 3.262, "totalMs": 493.85, "avgUs": 493.9, "conns": 1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"gc-ws","pid":633378,"n":1000,"firstMs":23.292,"totalMs":267.533,"avgUs":267.5,"conns":1,"rep":5,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"gc-h2","pid":633408,"n":1000,"firstMs":17.394,"totalMs":421.656,"avgUs":421.7,"conns":1,"rep":5,"serverPid":"619766"}
+{"caller":"node","server":"python","mode":"grpc","pid":633437,"n":1000,"firstMs":22.835,"totalMs":377.982,"avgUs":378,"conns":1,"rep":5,"serverPid":"621501"}
+{"caller":"node","server":"python","mode":"grpcweb","pid":633469,"n":1000,"firstMs":13.149,"totalMs":968.998,"avgUs":969,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"python","mode":"grpcws","pid":633497,"n":1000,"firstMs":42.838,"totalMs":1499.594,"avgUs":1499.6,"conns":0,"rep":5,"serverPid":"621541"}
+{"caller":"netcore","server":"python","mode":"gc-ws","pid":633541,"n":1000,"firstMs":177.076,"totalMs":223.797,"avgUs":223.8,"conns":1,"rep":5,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"gc-h2","pid":633571,"n":1000,"firstMs":215.04,"totalMs":485.216,"avgUs":485.2,"conns":1,"rep":5,"serverPid":"619766"}
+{"caller":"netcore","server":"python","mode":"grpc","pid":633611,"n":1000,"firstMs":81.522,"totalMs":379.453,"avgUs":379.5,"conns":1,"rep":5,"serverPid":"621501"}
+{"caller":"netcore","server":"python","mode":"grpcweb","pid":633644,"n":1000,"firstMs":75.43,"totalMs":478.055,"avgUs":478.1,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller": "python", "server": "python", "mode":"gc-ws", "pid": 633683, "n": 1000, "firstMs": 20.078, "totalMs": 319.768, "avgUs": 319.8, "conns": 1,"rep":5,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"gc-h2", "pid": 633706, "n": 1000, "firstMs": 23.511, "totalMs": 620.531, "avgUs": 620.5, "conns": 1,"rep":5,"serverPid":"619766"}
+{"caller": "python", "server": "python", "mode":"grpc", "pid": 633725, "n": 1000, "firstMs": 2.545, "totalMs": 293.374, "avgUs": 293.4, "conns": 1,"rep":5,"serverPid":"621501"}
+{"caller": "python", "server": "python", "mode":"grpcweb", "pid": 633759, "n": 1000, "firstMs": 3.637, "totalMs": 641.199, "avgUs": 641.2, "conns": 1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"gc-ws","pid":633787,"n":1000,"firstMs":23.05,"totalMs":213.952,"avgUs":214,"conns":1,"rep":5,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"gc-h2","pid":633819,"n":1000,"firstMs":17.714,"totalMs":350.229,"avgUs":350.2,"conns":1,"rep":5,"serverPid":"619769"}
+{"caller":"node","server":"node","mode":"grpc","pid":633848,"n":1000,"firstMs":20.867,"totalMs":357.308,"avgUs":357.3,"conns":1,"rep":5,"serverPid":"621504"}
+{"caller":"node","server":"node","mode":"grpcweb","pid":633882,"n":1000,"firstMs":118.845,"totalMs":774.024,"avgUs":774,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"node","mode":"grpcws","pid":633908,"n":1000,"firstMs":51.255,"totalMs":1579.253,"avgUs":1579.3,"conns":0,"rep":5,"serverPid":"621542"}
+{"caller":"netcore","server":"node","mode":"gc-ws","pid":633953,"n":1000,"firstMs":200.152,"totalMs":162.214,"avgUs":162.2,"conns":1,"rep":5,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"gc-h2","pid":633984,"n":1000,"firstMs":175.205,"totalMs":301.092,"avgUs":301.1,"conns":1,"rep":5,"serverPid":"619769"}
+{"caller":"netcore","server":"node","mode":"grpc","pid":634025,"n":1000,"firstMs":76.243,"totalMs":215.137,"avgUs":215.1,"conns":1,"rep":5,"serverPid":"621504"}
+{"caller":"netcore","server":"node","mode":"grpcweb","pid":634056,"n":1000,"firstMs":71.189,"totalMs":323.184,"avgUs":323.2,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller": "python", "server": "node", "mode":"gc-ws", "pid": 634090, "n": 1000, "firstMs": 20.312, "totalMs": 213.043, "avgUs": 213.0, "conns": 1,"rep":5,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"gc-h2", "pid": 634111, "n": 1000, "firstMs": 19.957, "totalMs": 484.373, "avgUs": 484.4, "conns": 1,"rep":5,"serverPid":"619769"}
+{"caller": "python", "server": "node", "mode":"grpc", "pid": 634139, "n": 1000, "firstMs": 2.513, "totalMs": 291.372, "avgUs": 291.4, "conns": 1,"rep":5,"serverPid":"621504"}
+{"caller": "python", "server": "node", "mode":"grpcweb", "pid": 634165, "n": 1000, "firstMs": 3.622, "totalMs": 498.711, "avgUs": 498.7, "conns": 1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"gc-ws","pid":634188,"n":1000,"firstMs":24.517,"totalMs":156.298,"avgUs":156.3,"conns":1,"rep":5,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"gc-h2","pid":634228,"n":1000,"firstMs":17.238,"totalMs":277.89,"avgUs":277.9,"conns":1,"rep":5,"serverPid":"619772"}
+{"caller":"node","server":"php","mode":"grpc","pid":634260,"n":1000,"firstMs":30.58,"totalMs":391.535,"avgUs":391.5,"conns":1,"rep":5,"serverPid":"621505"}
+{"caller":"node","server":"php","mode":"grpcweb","pid":634285,"n":1000,"firstMs":15.682,"totalMs":940.118,"avgUs":940.1,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"php","mode":"grpcws","pid":634319,"n":1000,"firstMs":41.348,"totalMs":1488.106,"avgUs":1488.1,"conns":0,"rep":5,"serverPid":"621543"}
+{"caller":"netcore","server":"php","mode":"gc-ws","pid":634353,"n":1000,"firstMs":162.865,"totalMs":124.362,"avgUs":124.4,"conns":1,"rep":5,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"gc-h2","pid":634385,"n":1000,"firstMs":184.726,"totalMs":267.347,"avgUs":267.3,"conns":1,"rep":5,"serverPid":"619775"}
+{"caller":"netcore","server":"php","mode":"grpc","pid":634424,"n":1000,"firstMs":74.612,"totalMs":312.488,"avgUs":312.5,"conns":1,"rep":5,"serverPid":"621505"}
+{"caller":"netcore","server":"php","mode":"grpcweb","pid":634455,"n":1000,"firstMs":69.53,"totalMs":405.04,"avgUs":405,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller": "python", "server": "php", "mode":"gc-ws", "pid": 634496, "n": 1000, "firstMs": 18.475, "totalMs": 180.994, "avgUs": 181.0, "conns": 1,"rep":5,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"gc-h2", "pid": 634516, "n": 1000, "firstMs": 21.433, "totalMs": 395.377, "avgUs": 395.4, "conns": 1,"rep":5,"serverPid":"619772"}
+{"caller": "python", "server": "php", "mode":"grpc", "pid": 634536, "n": 1000, "firstMs": 4.943, "totalMs": 258.087, "avgUs": 258.1, "conns": 1,"rep":5,"serverPid":"621505"}
+{"caller": "python", "server": "php", "mode":"grpcweb", "pid": 634563, "n": 1000, "firstMs": 4.115, "totalMs": 611.412, "avgUs": 611.4, "conns": 1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"gc-ws","pid":634601,"n":1000,"firstMs":22.237,"totalMs":163.639,"avgUs":163.6,"conns":1,"rep":5,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"gc-h2","pid":634631,"n":1000,"firstMs":17.35,"totalMs":239.32,"avgUs":239.3,"conns":1,"rep":5,"serverPid":"619778"}
+{"caller":"node","server":"ruby","mode":"grpc","pid":634660,"n":1000,"firstMs":21.83,"totalMs":548.72,"avgUs":548.7,"conns":1,"rep":5,"serverPid":"621507"}
+{"caller":"node","server":"ruby","mode":"grpcweb","pid":634700,"n":1000,"firstMs":15.412,"totalMs":1111.52,"avgUs":1111.5,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller":"node","server":"ruby","mode":"grpcws","pid":634728,"n":1000,"firstMs":42.804,"totalMs":1522.979,"avgUs":1523,"conns":0,"rep":5,"serverPid":"621544"}
+{"caller":"netcore","server":"ruby","mode":"gc-ws","pid":634765,"n":1000,"firstMs":163.753,"totalMs":139.05,"avgUs":139,"conns":1,"rep":5,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"gc-h2","pid":634794,"n":1000,"firstMs":164.964,"totalMs":278.896,"avgUs":278.9,"conns":1,"rep":5,"serverPid":"619778"}
+{"caller":"netcore","server":"ruby","mode":"grpc","pid":634834,"n":1000,"firstMs":136.678,"totalMs":332.384,"avgUs":332.4,"conns":1,"rep":5,"serverPid":"621507"}
+{"caller":"netcore","server":"ruby","mode":"grpcweb","pid":634874,"n":1000,"firstMs":71.18,"totalMs":490.492,"avgUs":490.5,"conns":1,"rep":5,"serverPid":"621539"}
+{"caller": "python", "server": "ruby", "mode":"gc-ws", "pid": 634906, "n": 1000, "firstMs": 19.722, "totalMs": 182.996, "avgUs": 183.0, "conns": 1,"rep":5,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"gc-h2", "pid": 634932, "n": 1000, "firstMs": 22.197, "totalMs": 608.751, "avgUs": 608.8, "conns": 1,"rep":5,"serverPid":"619778"}
+{"caller": "python", "server": "ruby", "mode":"grpc", "pid": 634955, "n": 1000, "firstMs": 3.442, "totalMs": 265.388, "avgUs": 265.4, "conns": 1,"rep":5,"serverPid":"621507"}
+{"caller": "python", "server": "ruby", "mode":"grpcweb", "pid": 634982, "n": 1000, "firstMs": 4.388, "totalMs": 915.38, "avgUs": 915.4, "conns": 1,"rep":5,"serverPid":"621539"}

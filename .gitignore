@@ -17,3 +17,19 @@ __pycache__/
 php-zts-src/
 .cursor/
 .DS_Store
+# grpc/ suite: downloaded tools, generated code, dependencies
+grpc/tools-bin/
+grpc/logs/
+grpc/callers/node/gen/
+grpc/callers/python/bench_pb2*.py
+grpc/servers/python/bench_pb2*.py
+grpc/servers/ruby/bench_pb.rb
+grpc/servers/ruby/bench_services_pb.rb
+grpc/servers/php/gen/
+grpc/servers/php/vendor/
+grpc/servers/php/composer.lock
+.rr.yaml.lock
+grpc/callers/netcore/nuget.config
+grpc/callers/netcore/packages/
+grpc/callers/node/g-*/
+grpc/servers/java/dependency-reduced-pom.xml

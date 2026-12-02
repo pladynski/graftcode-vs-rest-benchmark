@@ -93,6 +93,10 @@ gg's HTTP port is the WebSocket port + 100.
 ### PHP modules
 The PHP server comes in two variants: `servers/php` has `Bench\Calc::add(int $a, int $b)`, and `servers/phpv` has `BenchV\Calc::add(array $ab)` (same `a + b`). Node and Python callers use `servers/php`; the .NET caller uses `servers/phpv`. In the same session, Node → PHP took 143.8 ms with `servers/php` and 131.4 ms with `servers/phpv`.
 
+## Graftcode vs gRPC
+
+A second suite in [`grpc/`](grpc/README.md) compares Graftcode with gRPC using the same callers, servers and method: gRPC-Web over HTTP/1.1, native gRPC over HTTP/2, Graftcode over HTTP/2, and gRPC-Web over WebSocket.
+
 ## Layout
 ```
 servers/<lang>/      modules hosted by gg (Graftcode side)

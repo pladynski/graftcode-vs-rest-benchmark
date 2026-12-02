@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package bench;
+
+option csharp_namespace = "BenchGrpc";
+option java_package = "bench.grpc";
+option java_multiple_files = true;
+option php_namespace = "Bench\\Grpc";
+option php_metadata_namespace = "Bench\\Grpc\\GPBMetadata";
+
+// Same operation as Calc.add(a, b) in the Graftcode and REST servers.
+service Calc {
+  rpc Add (AddRequest) returns (AddReply);
+}
+
+message AddRequest {
+  int32 a = 1;
+  int32 b = 2;
+}
+
+message AddReply {
+  int32 result = 1;
+}

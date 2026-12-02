@@ -1,0 +1,6 @@
+{
+  "name": "bench/grpc-server-php",
+  "require": { "php": ">=8.1", "spiral/roadrunner-grpc": "^3.4", "google/protobuf": "^4.0" },
+  "autoload": { "psr-4": { "Bench\\Grpc\\": "gen/Bench/Grpc/", "App\\": "src/" } },
+  "config": { "allow-plugins": { "php-http/discovery": false } }
+}

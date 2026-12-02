@@ -1,0 +1,4 @@
+{ "name": "grpc-bench-caller-node", "private": true, "type": "module",
+  "dependencies": { "@grpc/grpc-js": "^1.12.0", "@grpc/proto-loader": "^0.7.13", "@connectrpc/connect": "^2.0.0", "@connectrpc/connect-node": "^2.0.0",
+                    "@bufbuild/protobuf": "^2.2.0", "@improbable-eng/grpc-web": "^0.15.0" },
+  "devDependencies": { "@bufbuild/protoc-gen-es": "^2.2.0" } }
